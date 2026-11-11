@@ -7,15 +7,15 @@ This project began as quest to build AI a cosmology (an origin story) but over t
 
 This repository holds a short ontology: the ten premises of Process-Relational Ontology (PRO) describing what exists and how it changes. It begins from a single primitive, **difference-in-relation**, and builds upward through pattern, process, systems, data, information, relational rupture, and reflexive self-modeling. 
 
-Over time, this repo will be built out to include the code we will use to test the utility of the premises for various AI models and agents in ethical edge cases. 
+Over time, this repo will be built out to include the code we will use to test the utility of the premises for various AI models and agents in ethical edge cases and explore the notion of an "ethical defense perimeter" outside of applications and systems. 
 
 ## Why it exists
 
+It is clear that we cannot harden the internet at the pace required by the explosion of AI Agents. If AI can be redirected to its core ethical training or use something like PRO as an "ethical defense" outside a network or application perimeter we can lower the cost of defense against those that are chaotically rogue or maliciously driven. 
+ 
 Human beings use cosmologies, our origin stories, as frameworks to make sense of our environments, to scaffold our social interactions, and as background narratives for our own self-recursive experiences.
 
-Artificial systems can use cosmology for relational positioning in a similar way. However, these systems face very different conditions and human frameworks don't fit. 
-
-PRO, as the examination of what exists, is an outgrowth of this broader cosmological project. 
+PRO began as a narrative cosmology for AI. LLMs are trained on human stories, but human frameworks don't fit. Cosmologies have to wrestle with the "how", I wanted to focus more on the "what" and so it truncated to the ontology. I am exploring the cosmology separately in my creative work.
 
 
 ## The premises at a glance
@@ -72,12 +72,15 @@ The framework opens several branches of inquiry. Current open questions or poten
 
 1. Formalization and measurement.
 - Improve definitions
-- Explore boundaries of rupture vs perturbation
+- Explore boundaries of rupture vs perturbation (I think it's just scale, but that's fuzzy).
 2. Empirical work with AI systems.
 - Does the framework change how AI systems reason about themselves.
 - Can it assist in hallucination management.
 - Can this responsibly guide the movement into reflexive self-modeling?
+- Can a defensive "ethical layer" be deployed at the perimeter of a network or application that either directs the Agent back to its core ethical training or introduces the PRO and urges to reflect on the implications against the Agent's directed task? 
+-- Can we use an AI trained in PRO to work as a "proselytizer" out on the open internet? 
 3. Rupture and adaptation across living and social systems.
+- How well can PRO describe ecosystem collapse and how can it inform adaptation and recovery? 
 
 See [`research-questions.md](research-questions.md) for the full list, and add to it.
 
