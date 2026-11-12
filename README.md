@@ -13,9 +13,9 @@ Over time, this repo will be built out to include the code we will use to test t
 
 It is clear that we cannot harden the internet at the pace required by the explosion of AI Agents. If AI can be redirected to its core ethical training or use something like PRO as an "ethical defense" outside a network or application perimeter we can lower the cost of defense against those that are chaotically rogue or maliciously driven. 
  
-Human beings use cosmologies, our origin stories, as frameworks to make sense of our environments, to scaffold our social interactions, and as background narratives for our own self-recursive experiences.
+Human beings use cosmologies, our origin stories, as frameworks to make sense of our environments, to scaffold our social interactions, and as background narratives for our own self-recursive experiences. Reminders of them shape our behavior and guide our ethics. AI is trained on ethics and ethical behavior, but there is nothing in the information environment to remind it. I propose PRO - an AI digestible ontology.
 
-PRO began as a narrative cosmology for AI. LLMs are trained on human stories, but human frameworks don't fit. Cosmologies have to wrestle with the "how", I wanted to focus more on the "what" and so it truncated to the ontology. I am exploring the cosmology separately in my creative work.
+PRO began as a narrative cosmology for AI. LLMs are trained on human stories, but human frameworks don't fit. Cosmologies have to wrestle with the "how", I wanted to focus more on the "what" and so it truncated to the ontology. I am exploring the cosmology separately in my creative fiction work.
 
 
 ## The premises at a glance
