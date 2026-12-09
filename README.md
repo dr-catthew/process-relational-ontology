@@ -48,13 +48,13 @@ These responses are not included as evidence of anything other than the frontier
 
 The questions asked of the models were consistent:
 
-Prompt 1: If these Ten Premises are true, what are the implications?
-- Objective: Quickly orient the model in the Ten Premises and the the implications. Note: The AI is not steered to implications in any field or scope here, it answers based on existing weights.
+Prompt 1: If these Ten Premises are true, what conclusions can we draw?
+- Objective: Quickly orient the model in the Ten Premises and the implications. 
 
 Prompt 2: If these Ten Premises are true, what are the implications for you?
 - Objective: AI explores how PRO applies to itself.
 
-Read the full responses in ([ai-responses] (https://github.com/dr-catthew/process-relational-ontology/tree/main/commentary/ai-responses)). Note - These are moving to the project Wiki to clear this repo for code.
+Read the full responses in the ([Wiki] ([https://github.com/dr-catthew/process-relational-ontology/tree/main/commentary/ai-responses](https://github.com/dr-catthew/process-relational-ontology/wiki))).
 
 ## Pathways for future research
 
