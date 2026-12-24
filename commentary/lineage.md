@@ -19,7 +19,7 @@ Meyer's Hawai'ian epistemology converges with Whitehead and Rovelli while ground
 Difference and Repetition (1968; trans. 1994) seeks a concept of difference prior to identity, not derived from comparing identical things. Its account of differential relations, whose terms are determined reciprocally, bears most directly on the unity of difference and relation. His work also informs the ontological primitive upon which PRO is built.
 
 
-A rough pull of the litertature:
+# A rough pull of the litertature:
 #### Substance and process
 • Bickhard, M. H. (2009). The interactivist model. Synthese 166(3): 547–591.
 • Harman, G. (2009). Prince of Networks: Bruno Latour and Metaphysics. Melbourne: re.press.
