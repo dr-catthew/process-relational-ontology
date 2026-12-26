@@ -33,7 +33,7 @@ For each cluster of premises, this review asks who supplies it, where they stop 
 
 **Where they stop.** A terminological divergence matters here. Floridi allows for data in the world before interpretation. PRO calls that level difference-in-relation and reserves *data* for what a system registers and encodes: no registration, no data.
 
-**What PRO adds:** a sequence from difference to data to information to use, with registration as a gradient and information changing when system boundaries change. The paper should argue for the narrower sense of *data* against Floridi’s.
+**What PRO adds:** a sequence from difference to data to information to use, with registration as a gradient and information changing when system boundaries change. The programme needs an argument for the narrower sense of *data* against Floridi’s.
 
 ## Premises 8–9: rupture and adaptation
 
@@ -51,11 +51,24 @@ For each cluster of premises, this review asks who supplies it, where they stop 
 
 **What PRO adds:** reflexivity as a structural threshold, continuous with the earlier premises, at which a system can register its own limits and ruptures. It leaves consciousness aside.
 
-## The view as a whole
+## The view as a whole: a research programme
 
-The nearest wide-ranging rivals are Whitehead, Simondon, Bateson, Luhmann and Floridi. The claim to test is that none of them joins a single primitive to registration-dependent data, rupture and structural reflexivity in one derivation. This review has not established that. It requires reading each rival against all ten premises, and Hegel, Plato’s *Sophist*, Derrida, DeLanda’s relations of exteriority and Schaffer’s priority monism remain uncovered.
+PRO’s strength lies less in any single premise than in what the premises do together. It is offered as a research programme in Lakatos’s (1978) sense: a hard core held fixed while work proceeds, revisable hypotheses around it, and a test of whether it keeps generating new questions and successful predictions. The proposed core is difference-in-relation as the single primitive (P1), with no new kind of existence arising at any later level (P10).
 
-Assembly also has to earn its place. A systems theorist or moderate structural realist could accept much of P5–P10 without P1, so the paper needs at least one consequence that depends on the primitive.
+**One vocabulary from primitive to self-transformation.** Each level is stated in terms of those before it. Pattern is difference-in-relation that has distinctly patterned; processes are creative patterns; systems are interdependent processes; data is the product of a system’s interaction with difference-in-relation; information is data in context; a reflexive system encodes difference about itself. Ontology, information and self-modelling therefore need no separate foundations and no bridging substance. A forest, an institution and an artificial system can be examined with the same terms while keeping their different relational characters.
+
+**Informational practice follows from the ontology.** Information exists only in relation, so changing boundaries or relations among data changes what information there is (P6). For artificial intelligence this is consequential. A claim, record or instruction carried from one context into another cannot be assumed to remain the same information. That gives a principled starting point for studying distortion and misuse in the wider information sphere.
+
+**An account of self-directed change.** Disruption can become rupture, with no return (P8). Rupture alters structure and memory and calls for new patterns (P9). A reflexive system can register its own ruptures as information and, where adaptive creativity permits, instigate transformation (P10). The premises thus run from what there is to how a system can deliberately remake itself, without any claim about consciousness.
+
+**What the programme opens.** The premises yield work to do:
+
+- State what makes a relation constitutive, so that perturbation and rupture can be told apart before the outcome is known.
+- Measure the gradient of registration across systems.
+- Define relational integrity, memory coherence and adaptive creativity, then test P9’s expectation that systems higher in them are better placed to build anew after rupture.
+- Test whether an AI given PRO tracks changes of context more reliably and takes part in fewer malicious actions.
+
+**What it has still to earn.** The premises describe; they do not say what ought to be done. A reduction in malicious action needs either an added normative premise or an empirical finding. The programme progresses if it predicts what rival accounts do not. Its novelty also remains to be shown by reading Whitehead, Simondon, Bateson, Luhmann and Floridi against all ten premises. Hegel, Plato’s *Sophist*, Derrida, DeLanda’s relations of exteriority and Schaffer’s priority monism are not yet covered.
 
 ## Pointer: artificial intelligence
 
@@ -90,6 +103,7 @@ This list contains the works cited above. † marks a detail still to confirm. U
 - Kastner, R. E. (2024). Conventional quantum theory does not support a coherent relational account. arXiv:2406.17290.
 - Koslicki, K. (2018). *Form, Matter, Substance*. Oxford University Press.
 - Ladyman, J. and Ross, D. (2007). *Every Thing Must Go*. Oxford University Press.
+- Lakatos, I. (1978). *The Methodology of Scientific Research Programmes: Philosophical Papers, Volume 1*, ed. J. Worrall and G. Currie. Cambridge University Press.
 - Lowe, E. J. (2006). *The Four-Category Ontology*. Oxford: Clarendon Press. † publisher and year
 - Luhmann, N. (1984/1995). *Social Systems*, trans. J. Bednarz with D. Baecker. Stanford University Press.
 - Maturana, H. and Varela, F. (1980). *Autopoiesis and Cognition*. Dordrecht: Reidel.
@@ -108,4 +122,3 @@ This list contains the works cited above. † marks a detail still to confirm. U
 - Watts, V. (2013). Indigenous place-thought and agency amongst humans and non-humans. *Decolonization* 2(1): 20–34.
 - Westerhoff, J. (2009). *Nāgārjuna’s Madhyamaka*. Oxford University Press.
 - Whitehead, A. N. (1929/1978). *Process and Reality*, corrected ed., D. R. Griffin and D. W. Sherburne. New York: Free Press. † edition details
-
