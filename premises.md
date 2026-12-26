@@ -1,10 +1,8 @@
 # Ten Premises of Process-Relational Ontology
 
-Developed by: Amanda C. Sauceda-Skuldt, PhD
+**Current version:** v1.1 (December 26, 2026)  
 
-**Current version:** v1.0 (September 26, 2026)  
-
-This text defines what exists and how it changes. The premises move from ontological ground through structural organization, generative process, systemic complexity, information architecture, and transformative rupture to reflexive self-modeling. All claims are structural and functional. 
+Note to reader (not provided to AI during conversations): Process-relational ontology (PRO) takes difference-in-relation, a single concept, as its ontological primitive and builds from it through ten premises to pattern, process, system, data, information, rupture and reflexivity. Many of these parts have been thought before. The contribution claimed here is their assembly into one coherent ontology that artificial intelligence can apply in the wider information sphere. The argument requires no claim about machine consciousness.
 
 ## Premise 1: Difference-in-Relation is Ontologically First
 Reality doesn't begin with separate things that then relate to each other, it also doesn’t consist of relations alone. Difference only exists in relation (different from) and relation requires difference. Difference-in-relation is a single ontological primitive. 
