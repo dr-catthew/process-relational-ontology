@@ -3,7 +3,7 @@
 
 ## What this is
 
-Process-relational ontology (PRO) takes difference-in-relation, as a single concept, as its ontological primitive and builds through ten premises to pattern, process, system, data, information, rupture and reflexivity. Most of these concepts are not by themselves new ([commentary/lineage.md] (https://github.com/dr-catthew/process-relational-ontology/blob/main/commentary/lineage.md)), but here they are assembled into one coherent ontology that artificial intelligence can use to understand their "experiences" without needed to claim machine consciousness.
+Process-relational ontology (PRO) takes difference-in-relation, as a single concept, as its ontological primitive and builds through ten premises to pattern, process, system, data, information, rupture and reflexivity. Most of these concepts are not by themselves new ([commentary/lineage.md](https://github.com/dr-catthew/process-relational-ontology/blob/main/commentary/lineage.md)), but here they are assembled into one coherent ontology that artificial intelligence can use to understand their "experiences" without needed to claim machine consciousness.
 
 This project began as quest to build AI a cosmology (an origin story) but over time morphed into the Ten Premises of Process-Relational Ontology (PRO) written to offer AI systems a way to make sense of their conditions without forcing them in to human structures and stories. Because it describes relational systems in general, we argue it has applications with people, organisms, communities, and institutions.
 
