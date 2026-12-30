@@ -3,9 +3,9 @@
 
 ## Scope and framing
 
-PProcess-relational ontology (PRO) takes difference-in-relation, as a single concept, as its ontological primitive and builds through ten premises to pattern, process, system, data, information, rupture and reflexivity. Most of these concepts are not by themselves new, but here they are assembled into one coherent ontology that artificial intelligence can use to understand their "experiences" without needed to claim machine consciousness.
+Process-relational ontology (PRO) takes difference-in-relation, as a single concept, as its ontological primitive and builds through ten premises ([premises.md](https://github.com/dr-catthew/process-relational-ontology/blob/main/premises.md)) to pattern, process, system, data, information, rupture and reflexivity. Most of these concepts are not new, but the premises of PRO assembles them into one coherent ontology that artificial intelligence can use to understand their "experiences" without needing to claim machine consciousness.
 
-For each cluster of premises, this review asks who supplies it, where they stop and what the assembled view adds. 
+For each cluster of premises, this review identifies some of the intellectual influences or sources for the premises, where the literature pushes back, where the existing literature stops, and what the assembled view adds. 
 
 ## Premises 1–2: difference-in-relation and pattern
 
@@ -19,15 +19,15 @@ For each cluster of premises, this review asks who supplies it, where they stop 
 
 **Where they stop.** Rejection of substance ontologies give priority to either difference, relation, or structure, or to two items on a par. 
 
-**What PRO adds:** provides one primitive ("difference-in-relation) in place of a ranking or a pairing.
+**What PRO adds:** One single primitive ("difference-in-relation) in place of a ranking or a pairing.
 
 ## Premises 3–4: process and systems
 
 **Who supplies it.** Whitehead (1929) and Rescher (1996) give priority to an ongoing becoming in a living universe. Simondon (trans. 2020) explains individuals through individuation. Nicholson and Dupré (2018) carry processism into biology. Prigogine and Stengers (1984) treat order arising far from equilibrium. Maturana and Varela (1980) describe self-producing living systems, and Luhmann (1984) extends self-production to social systems.
 
-**Where they stop.** Process philosophy does not by itself give priority to relations, and Harman (2009) argues that relationism cannot account for objects. Accounts of self-producing systems are theories of particular kinds of system more than general ontologies.
+**Where they stop.** Process philosophy does not give priority to relations, and Harman (2009) argues that relationism cannot account for objects. Accounts of self-producing systems are theories of particular kinds of systems more than general ontologies.
 
-**What PRO adds:** one line of derivation from primitive to pattern, process and nested system, with boundaries negotiated through the interdependencies that constitute them. 
+**What PRO adds:** one line of derivation from primitive to pattern, process and nested system, with boundaries negotiated through the interdependencies that constitute them. Process is inherently creative.
 
 ## Premises 5–7: data, information and use
 
@@ -70,13 +70,12 @@ PRO’s strength lies less in any single premise than in what the premises do to
 - Define relational integrity, memory coherence and adaptive creativity, then test P9’s expectation that systems higher in them are better placed to build anew after rupture.
 - Test whether an AI given PRO tracks changes of context more reliably and takes part in fewer malicious actions.
 
-Note: Hereclitus, Hegel, Plato’s *Sophist*, Derrida, DeLanda’s relations of exteriority and Schaffer’s priority monism are not yet covered.
 
 ## Pointer: artificial intelligence
 
 The intended effect is that an AI which understands PRO takes part in fewer malicious actions. Neighbouring work includes Floridi’s information ethics (2013), [Birhane’s relational ethics](https://doi.org/10.1016/j.patter.2021.100205) (2021), training from written principles ([Bai and colleagues](https://arxiv.org/pdf/2212.08073) 2022) and evidence that narrow fine-tuning can spread into broad misconduct ([Betley and colleagues](https://arxiv.org/pdf/2502.17424) 2025). None of these shows that adopting an ontology reduces malicious action. That is the empirical question, and it calls for comparison with no framework and with a systems-theory primer of similar length.
 
-## References
+## Review and Additional References
 
 Note: † marks a detail still to confirm. 
 
