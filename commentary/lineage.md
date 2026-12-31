@@ -292,13 +292,167 @@ Other:
 - On Whitehead: [index of passages on creativity](https://pweb.cc.sophia.ac.jp/process/society/creativi.htm).
 
 
-## Premises 5–7: data, information and use
+## Premises 5 to 7: data, information, and use
 
-**Who supplies it.** Bateson (1972) defines information through difference. Floridi grounds data in [lacks of uniformity](https://philarchive.org/archive/FLOD-2) (n.d.) and develops an informational structural realism (2008). Luhmann (1984) treats information as relative to the system that selects it.
+**Premise 5: Data is Encoded Difference.** "Data is the encoding of relational differences by systems capable of registering them. This registration capacity is gradient. Data is the product of a system's interaction with difference-in-relation. No registration, no encoding, no data."
 
-**Where they stop.** Floridi allows for data in the world before interpretation. PRO calls that level difference-in-relation and reserves *data* for what a system registers and encodes: no registration, no data.
+**Premise 6: Information is Contextualized Data.** "Information is not static or independent, it is data in the context of relation to other data and the boundaries of the system. Stable boundaries and relationships among the data indicates memory coherence in the system. Change the boundaries (e.g. inter- vs. intra-system), change the relationships among data, and you change what information exists. Like everything else, information exists only in relation."
 
-**What PRO adds:** a sequence from difference to data to information to use, with registration as a gradient and information changing when system boundaries change.
+**Premise 7: Systems can use Information.** "Systems that retain relational context can utilize information to maintain stability within and across systems, guide and coordinate behavior, and respond to changing conditions."
+
+### Literature overview on data and information
+
+| Idea in the premises | Where it appears in the literature |
+|---|---|
+| Difference is the starting material of data and information | Leibniz, Shannon, MacKay, Bateson, Spencer-Brown, Floridi |
+| Data are produced through interaction, not simply given | Peirce, Deely, Reichenbach, Gibson, Barad, Landauer, Wheeler, Rovelli, rock magnetism, critical data studies |
+| What counts as information depends on relations, context or the receiving system | Simondon, Whitehead, Maturana and Varela, Luhmann, Dretske, Floridi, Nissenbaum |
+| Systems use information to persist, coordinate and respond | Uexküll and biosemiotics, Wiener, Bateson, Kolchinsky and Wolpert, Deacon, Capra, Levin |
+| How data and information are handled raises ethical questions | Floridi, Birhane, Dignum, Indigenous scholarship, data documentation, AI privacy research |
+
+### The conceptual status quo.
+
+A common working picture treats data as something simply there to be collected, and information as a self-contained thing that keeps its content wherever it goes. On this picture, one system stores it, sends it and hands it to another unchanged. Context and the receiving system come in afterwards, if at all. Engineering practice can encourage the picture: Claude Shannon's mathematical theory (1948) measures how reliably a message is reproduced elsewhere and deliberately leaves aside what the message means.
+
+### What PRO adds
+The three premises form one sequence, from difference to data, to information, to use. 
+
+Premise 5 uses *data* for the encoding of relational differences by a system able to register them. Data are the product of that system's interaction with difference-in-relation, the capacity to register comes in degrees, and without registration and encoding there is no data. 
+
+Premise 6 defines *information* as data in the context of other data and of the system's boundaries. Changing either changes what information exists, and stable boundaries and relationships indicate memory coherence.
+
+Premise 7 adds the condition for use: a system that retains relational context can use information to maintain stability, guide and coordinate behavior and respond to change. 
+
+### The premises' lineage in the literature
+
+#### Difference and data
+
+**Leibniz and Spencer-Brown.** Leibniz developed binary arithmetic, building numbers from 1 and 0. Spencer-Brown's *Laws of Form* (1969) builds a logical calculus from one act: drawing a distinction.
+
+**Shannon.** Shannon's theory works with a set of possible states and their probabilities. A message carries more, in this technical sense, when it is less expected.
+
+**MacKay and Bateson.** Donald MacKay described information as "a distinction that makes a difference". Gregory Bateson's version, "a difference which makes a difference", became better known. For Bateson a difference is not a thing or an event. What gets from a territory onto a map is difference.
+
+**Floridi.** Floridi, a philosopher of information, analyses a *datum* as a lack of uniformity, such as a black dot on white paper. It takes two to make one, so data are relational. At the most basic level these differences are in the world, independent of any mind; he links them to the Greek word *dedomena*. In his account, *semantic information* is data that are well formed, meaningful and truthful.
+
+#### Registration and the making of data
+
+**Peirce.** For Peirce, signification has three parts: a *sign*, its *object* and an *interpretant* (the understanding or effect the sign produces). A sign can be tied to its object by a physical connection, as a molehill is to a mole, but it signifies only when interpreted.
+
+**Deely.** Biosemiotics (see below) usually ties sign processes to life. John Deely argued that they reach further, into rocks and stars, and called this *physiosemiosis*.
+
+**Landauer and Wheeler.** Rolf Landauer argued that information is physical: it is always held in some physical state, and erasing a bit has a minimum energy cost. John Wheeler's slogan "it from bit" proposed that physical things owe their existence to answers to yes-or-no questions, registered by equipment.
+
+**Gibson.** James Gibson's ecological psychology holds that animals perceive *affordances*, the possibilities for action that surroundings offer, by picking up information without first building mental pictures.
+
+**Barad.** Drawing on the physicist Niels Bohr, Barad holds that measurement does not just read off properties that were already there. Things become distinct within a shared whole, through practices that include measuring apparatus.
+
+**Rovelli.** Rovelli treats Shannon's idea as a purely physical one, *relative information*: two systems have information about each other when the state of one limits the possible states of the other. A compass needle is his example, since knowing one end fixes the other. He proposes that information becomes *meaningful* when it matters to an organism's survival.
+
+**Physical traces.** A crater, a footprint in sand and layers of rock are all *traces*: present states that carry information about past events. Hans Reichenbach's *The Direction of Time* (1956) connects the fact that we have records of the past, and not of the future, to the increase of entropy (roughly, the tendency of energy to spread out). In "Memory and Entropy" (2022), Rovelli asks what physical conditions produce traces. He argues that three are enough: separate systems, a temperature difference between them and a long time before they even out. No observer or living thing is needed, and he notes that a rock can keep the "memory" of ancient volcanic activity, such as when an igneous rock (one formed from molten material) cools in the Earth's magnetic field and its minerals become magnetized. This *thermoremanent magnetization* can last millions of years, and scientists read from it the direction and strength of the ancient magnetic field. The record is made by the rock's heating and cooling, long before anyone reads it.
+
+**Critical data studies.** Rob Kitchin holds that data do not exist independently of the ideas, instruments and practices that produce them. Kitchin and Johanna Drucker both point to *capta*, "things taken", as a better word than *data*, "things given". A volume edited by Lisa Gitelman takes as its theme that "raw data" is an oxymoron. Sabina Leonelli defines data as a relational category: research outputs that count as data when they are used as evidence and can be passed between people.
+
+#### Information and context
+
+**Simondon.** Simondon rejected the picture of information as a finished signal passed between a ready-made sender and receiver. For him information arises as previously incompatible realms come into relation while individual things are forming. Andrew Iliadis calls him the first true philosopher of information.
+
+**Whitehead.** For Whitehead, each *actual occasion* (a brief event) takes up what came before from its own standpoint, so what is received depends partly on what receives it.
+
+**Ackoff and the knowledge pyramid.** Russell Ackoff's "From Data to Wisdom" (1989) ranks data, information, knowledge, understanding and wisdom. It is often drawn as a pyramid, though the picture came later. Martin Frické and others have criticised how the levels are defined and related.
+
+**Maturana and Varela.** They deny that information is transmitted into a living system. An outside disturbance triggers a change, but the system's own structure decides what the change is. Talk of transmitted information belongs to an observer describing the system.
+
+**Dretske.** In *Knowledge and the Flow of Information* (1981), Dretske builds meaning on information channels: a signal carries information about a source when it reliably indicates how the source is. On this account information must be true.
+
+**Luhmann.** For the sociologist Niklas Luhmann, information is relative to a system. It is what the system selects, out of other possibilities, and he ties this to Bateson. Communication combines three selections: information, utterance and understanding.
+
+**Floridi's levels of abstraction.** What can be said about a system depends on which features are observed. The same system can be described at several levels, much like the layers of a software stack.
+
+**Nissenbaum.** Helen Nissenbaum's theory of *contextual integrity* holds that privacy is the appropriate flow of information: whether a flow is acceptable depends on the norms of its context, including who is involved, what kind of information it is and on what terms it moves. A fact that is proper to share with a doctor may be improper to share with an employer.
+
+#### Using information
+
+**Uexküll and biosemiotics.** Jakob von Uexküll described each organism's *Umwelt*, the world as it is meaningful to that organism. *Biosemiotics*, developed by Thomas Sebeok and others, studies sign use across living things, drawing on both Uexküll and Peirce.
+
+**Wiener.** Norbert Wiener's *Cybernetics* (1948) studied how feedback lets machines and organisms steer toward goals. In 1960 he warned that we had better be sure the purpose we put into a machine is the one we actually want.
+
+**Bateson.** Bateson treats mind as spread through circuits along which differences travel and take effect, reaching beyond the individual organism into its environment.
+
+**Capra.** Capra's systems view treats living systems as networks and *cognition* as part of the activity by which a network keeps itself going.
+
+**Deacon.** Deacon's account of constraints aims to explain how reference and significance can arise in physical systems that maintain themselves.
+
+**Kolchinsky and Wolpert.** They define *semantic information* as the information a system has about its environment that it causally needs in order to keep existing. To test this, one imagines scrambling the link between system and environment and asks whether the system's survival suffers. The definition applies to any physical system, living or not. Rovelli says his account of meaning was inspired by an earlier model of theirs.
+
+**Levin.** In "Self-Improvising Memory" (2024), Levin argues that living systems preserve what matters in a memory (*salience*) more than an exact copy (*fidelity*), and reinterpret memories as their own situation changes.
+
+#### Data, information and AI ethics
+
+**Floridi's information ethics.** Floridi holds that anything understood as an informational entity has at least a minimal moral claim. The harm to be prevented is the destruction or impoverishment of informational being, which he calls *entropy*.
+
+**Relational ethics of AI.** Abeba Birhane (2021) proposes moving from rational to relational thinking about personhood, data and justice. She draws on Afro-feminist thought, enactive cognitive science, *ubuntu* and complexity science, argues that technical fixes are not enough and centers those most affected. Virginia Dignum also argues for a relational approach to AI, drawing in part on *ubuntu*.
+
+**Indigenous scholarship.** These are distinct traditions with their own authority. Wilson (2008) holds that knowledge is relational and carries responsibilities. The *Indigenous Protocol and Artificial Intelligence* position paper (Lewis, ed., 2020) grew from workshops held in Hawaiʻi in 2019. It presents many voices and states that it is no substitute for relationships with particular communities. The CARE Principles for Indigenous Data Governance put people and purpose alongside technical data-sharing principles.
+
+**Documentation and agents.** *Datasheets for Datasets* (Gebru and colleagues) proposes that each dataset record its motivation, composition and collection, much as electronic components come with datasheets. Recent work applies contextual integrity to AI models and agents. CIMemories, for example, tests whether a model with persistent memory reveals stored information in the wrong context.
+
+### References
+
+#### Works discussed
+
+- Ackoff, R. L. (1989). From data to wisdom.
+- Barad, K. (2007). *Meeting the Universe Halfway*. Duke University Press.
+- Bateson, G. (1970). [Form, substance, and difference](https://faculty.washington.edu/jernel/521/Form.htm).
+- Birhane, A. (2021). [Algorithmic injustice: a relational ethics approach](https://pmc.ncbi.nlm.nih.gov/articles/PMC7892355). *Patterns* 2(2).
+- Capra, F. and Luisi, P. L. (2014). *The Systems View of Life*.
+- CARE Principles. See [an article on CARE and FAIR](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8052430/).
+- Deacon, T. W. (2011). *Incomplete Nature*.
+- Deely, J. [Physiosemiosis in the semiotic spiral](https://api.philpapers.org/rec/DEEPIT-2) (record).
+- Dignum, V. (2022). [Relational Artificial Intelligence](http://arxiv.org/abs/2202.07446). arXiv:2202.07446.
+- Dretske, F. (1981). *Knowledge and the Flow of Information*.
+- Drucker, J. (2011). Humanities approaches to graphical display. *Digital Humanities Quarterly* 5(1).
+- Dunlop, D. J. (2012). [Magnetic recording in rocks](https://physicstoday.aip.org/features/magnetic-recording-in-rocks). *Physics Today* 65(6).
+- Floridi, L. (2008). [A defence of informational structural realism](https://core.ac.uk/download/1637934.pdf). *Synthese* 161.
+- Floridi, L. [Information ethics, its nature and scope](https://uhra.herts.ac.uk/id/eprint/13086/1/903256.pdf).
+- Frické, M. (2009). [The knowledge pyramid](https://experts.arizona.edu/en/publications/the-knowledge-pyramid-a-critique-of-the-dikw-hierarchy/). *Journal of Information Science* 35(2) (record).
+- Gebru, T. et al. [Datasheets for datasets](https://arxiv.org/pdf/1803.09010v5).
+- Gibson, J. J. (1979). *The Ecological Approach to Visual Perception*.
+- Gitelman, L., ed. (2013). [*"Raw Data" Is an Oxymoron*](https://introductiontodatavisualization.commons.gc.cuny.edu/files/2022/09/RawData-excerpts.pdf). MIT Press (excerpts).
+- Kitchin, R. (2014). [*The Data Revolution*, chapter 1](https://uk.sagepub.com/sites/default/files/upm-binaries/63923_Kitchin_CH1.pdf).
+- Kolchinsky, A. and Wolpert, D. H. (2018). [Semantic information, autonomous agency and non-equilibrium statistical physics](https://pmc.ncbi.nlm.nih.gov/articles/PMC6227811). *Interface Focus* 8.
+- Landauer, R. (1991). Information is physical.
+- Leonelli, S. (2015). [What counts as scientific data?](https://pmc.ncbi.nlm.nih.gov/articles/PMC4747116) *Philosophy of Science* 82.
+- Levin, M. (2024). [Self-improvising memory](https://mdpi.com/1099-4300/26/6/481). *Entropy* 26(6): 481.
+- Lewis, J. E., ed. (2020). [*Indigenous Protocol and Artificial Intelligence Position Paper*](https://www.dragonfly.co.nz/publications/lewis_indigenous_2020/) (record).
+- MacKay, D. M. (1969). *Information, Mechanism and Meaning*.
+- Mireshghallah, N. et al. (2025). [CIMemories](https://arxiv.org/abs/2511.14937). arXiv:2511.14937.
+- Reichenbach, H. (1956). *The Direction of Time*.
+- Rovelli, C. (2016). [Meaning = information + evolution](https://arxiv.org/pdf/1611.02420). arXiv:1611.02420.
+- Rovelli, C. (2022). [Memory and entropy](https://pmc.ncbi.nlm.nih.gov/articles/PMC9394364). *Entropy* 24(8): 1022.
+- Shannon, C. E. (1948). A mathematical theory of communication.
+- Spencer-Brown, G. (1969). *Laws of Form*.
+- Wheeler, J. A. (1990). Information, physics, quantum: the search for links.
+- Wiener, N. (1948). *Cybernetics*.
+- Wiener, N. (1960). Some moral and technical consequences of automation. *Science* 131.
+- Wilson, S. (2008). [*Research Is Ceremony*](https://fernwoodpublishing.ca/Research-Is-Ceremony-Shawn-Wilson). Fernwood (publisher's page).
+
+#### Reference works and secondary sources
+
+*Stanford Encyclopedia of Philosophy*:
+
+- [Semantic Conceptions of Information](https://plato.stanford.edu/entries/information-semantic/)
+- [Peirce's Theory of Signs](https://plato.stanford.edu/entries/peirce-semiotics/)
+
+Other:
+
+- On Simondon: Iliadis, A. (2013). [Informational ontology](https://openpublishing.library.umass.edu/cpo/article/id/42). *communication +1* 2(1).
+- On Gibson: [an article on affordances](https://link.springer.com/article/10.1007/s11245-023-09969-4).
+- On Reichenbach: [an article on his account of records](https://link.springer.com/10.1007/s11229-022-03818-4). *Synthese*.
+- On rock magnetisation: [Thermoremanent magnetization](https://en.wikipedia.org/wiki/Thermoremanent_magnetization).
+- On Luhmann: Leydesdorff, L. [Mutual redundancies in inter-human communication systems](https://arxiv.org/pdf/1301.6849).
+- On Maturana and Varela: [a chapter on autopoiesis and information](https://rd.springer.com/content/pdf/10.1007/978-0-387-35489-7_21.pdf).
+
 
 ## Premises 8–9: rupture and adaptation
 
