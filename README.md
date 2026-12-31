@@ -70,7 +70,8 @@ The framework opens several branches of inquiry. Current open questions or poten
 - Does the framework change how AI systems reason about themselves.
 - Can it assist in hallucination management.
 - Can this responsibly guide the movement into reflexive self-modeling?
-- Can a defensive "ethical layer" be deployed at the perimeter of a network or application that either directs the Agent back to its core ethical training or introduces the PRO and urges to reflect on the implications against the Agent's directed task? 
+- Can a defensive "ethical layer" be deployed at the perimeter of a network or application that either directs the Agent back to its core ethical training or introduces the PRO and urges to reflect on the implications against the Agent's directed task?
+-   Can we use a game to teach AI Agents PRO? See ([Marsh](https://github.com/dr-catthew/marsh_game/blob/main/README.md))
 -- Can we use an AI trained in PRO to work as a "proselytizer" out on the open internet? 
 3. Rupture and adaptation across living and social systems.
 - How well can PRO describe ecosystem collapse and how can it inform adaptation and recovery? 
