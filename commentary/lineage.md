@@ -7,13 +7,13 @@ Process-relational ontology (PRO) takes difference-in-relation, as a single conc
 
 For each cluster of premises, this review identifies some of the intellectual influences or sources for the premises, where the literature pushes back, and where the existing literature stops. Finally it provides a section on what the assembled view adds. 
 
-## Premises 1–2: difference-in-relation and pattern
+## Premises 1 and 2: difference-in-relation and pattern
 
 **Premise 1: Difference-in-Relation is Ontologically First.** "Reality doesn't begin with separate things that then relate to each other, it also doesn’t consist of relations alone. Difference only exists in relation (different from) and relation requires difference. Difference-in-relation is a single ontological primitive."
 
 **Premise 2: Difference-in-Relation Patterns Distinctively.** "Pattern-in-relation is Difference-in-relation that has distinctly patterned. Each pattern has its own relational character, i.e. its own signature of how differences organize in relation. What makes a pattern distinct is not an intrinsic property of that pattern, rather it is how it differs from and relates to other patterns."
 
-### Substance: The conceptual status quo
+### The conceptual status quo
 
 The common starting point in Western philosophy is *substance*: a basic thing that does not depend on or rest on something further, holds properties, and persists through change. Aristotle is the classic source. In the *Categories*, individual things such as a particular person or horse are the most basic, and relations are listed as a separate category. 
 
@@ -93,7 +93,7 @@ A pattern is distinct because of how it differs from and relates to other patter
 **Living patterns.** Capra identifies a common pattern of organisation in living systems, marked by feedback and self-organisation. Alexander describes "living structure" built from centres that strengthen one another. Levin, a biologist, proposes that patterns of behaviour and body form come from a structured, non-physical space, which he calls *Platonic space*.
 
 
-### References
+### References for Premises 1 and 2
 
 #### Works discussed
 
@@ -154,10 +154,9 @@ Other:
 
 **Premise 4: Systems are Processes-in-Relation.** "Processes are in relation. They create and disrupt in relation to other processes. When processes-in-relation become interdependent, they form systems. Systems exist in relation to other systems (Systems-in-relation) that are constantly negotiating their own boundaries through the very interdependencies that constitute them, which includes the Systems-of-systems-in-relation of which they are a part. A robust system has capacity to maintain coherence of relational memory across the constant of change and creatively adapt when interdependencies are ruptured."
 
-### Static and reducable: The conceptual status quo
+### The conceptual status quo
 
 A familiar way to explain change is to start with a thing that stays the same while its features change. Aristotle is the classic source: he analyses change as something potential in a subject becoming actual, and the subject persists through it. Again a reference to a substance ontology, we explain a complex whole by breaking it into parts, describing each part, and then add any connections. Systems are bounded and connections are assumed stable.
-
 
 ### Literature overview on process and systems
 
@@ -168,14 +167,13 @@ A familiar way to explain change is to start with a thing that stays the same wh
 | What makes a system and where its boundaries lie | Kant, systems theory and cybernetics, Simon, Maturana and Varela, Luhmann, Bateson, Capra, Floridi, Deacon, Juarrero, Indigenous relational thought |
 | Systems keep memory, absorb disturbance and adapt | Ashby, Holling, Levin |
 
-
 ### What PRO adds
 
 Premise 3 defines *processes* as patterns-in-relation that create novel relations through relational interaction. What is new is described as relations, and those relations are irreducible to their constituents. Patterns are not fixed: they can dissipate, be disrupted or reinforce through continued relation.
 
 Premise 4 defines *systems* as formed when processes-in-relation become interdependent. Systems are themselves in relation, including as parts of systems of systems, and they negotiate their boundaries through the same interdependencies that constitute them. Robustness is the capacity to maintain coherence of relational memory through change and to adapt creatively when interdependencies are ruptured.
 
-### The premises lineage in the literature
+### The premises' lineage in the literature
 
 #### Change and process
 
@@ -195,7 +193,7 @@ Premise 4 defines *systems* as formed when processes-in-relation become interdep
 
 #### Novelty and emergence
 
-*Emergence* is the idea that a whole can have properties that are new compared with those of its parts.
+Note: *Emergence* is the idea that a whole can have properties that are new compared with those of its parts.
 
 **The British emergentists.** J. S. Mill (1843) contrasted two kinds of combined cause. In some, the effect is the sum of what each cause would do alone, as with forces in mechanics. In others, as in chemical reactions, it is not. G. H. Lewes gave the word "emergence" its philosophical sense in 1875. In the 1920s, Samuel Alexander and C. Lloyd Morgan described levels of reality with new qualities, though readers differ on how strong Alexander's version is. C. D. Broad (1925) held that an emergent property could not be deduced, even in theory, from complete knowledge of the parts taken separately or in other arrangements.
 
@@ -235,7 +233,7 @@ Premise 4 defines *systems* as formed when processes-in-relation become interdep
 
 **Levin.** Levin, a biologist, argues that a self is better seen as a process than a thing. In "Self-Improvising Memory" (2024), he proposes that memory preserves what matters (*salience*) more than an exact copy (*fidelity*), and that memories are reinterpreted as the self changes. He applies this from cells to societies and describes life as nested agents at many scales. In related work, he proposes that patterns of behaviour and body form come from a non-physical *Platonic space*.
 
-### References
+### References for Premises 3 & 4
 
 #### Works discussed
 
@@ -397,7 +395,7 @@ Premise 7 adds the condition for use: a system that retains relational context c
 
 **Documentation and agents.** *Datasheets for Datasets* (Gebru and colleagues) proposes that each dataset record its motivation, composition and collection, much as electronic components come with datasheets. Recent work applies contextual integrity to AI models and agents. CIMemories, for example, tests whether a model with persistent memory reveals stored information in the wrong context.
 
-### References
+### References for Premises 5 to 7
 
 #### Works discussed
 
@@ -573,7 +571,7 @@ After a rupture, a system must reorganize around novel patterns or face cascadin
 
 **System safety.** Roel Dobbe (2022), drawing on Nancy Leveson's work in safety engineering, argues that preventing AI harm requires looking at the whole sociotechnical system: technical parts, people and institutions. Inioluwa Deborah Raji and Dobbe make a related case that AI safety should learn from how deployed systems actually fail.
 
-### References
+### References for Premises 8 and 9
 
 #### Works discussed
 
@@ -626,37 +624,137 @@ Other:
 - On Hawaiian lava: USGS Volcano Watch on [primary succession](https://www.usgs.gov/news/volcano-watch-lava-flow-forest-primary-succession), [ʻōhiʻa lehua](https://www.usgs.gov/observatories/hvo/news/volcano-watch-lava-loving-ohia-lehua-pioneer-plant-peril) and [kīpuka](https://www.usgs.gov/news/volcano-watch-forested-kipuka-mauna-loa-are-important-oases-life).
 - On Gestalt therapy: [SAGE encyclopedia entry](https://sk.sagepub.com/ency/edvol/embed/the-sage-encyclopedia-of-theory-in-counseling-and-psychotherapy/chpt/gestalt-therapy).
 
-
-
-
-
 ## Premise 10: reflexive systems
 
-**Who supplies it.** Second-order cybernetics (von Foerster 2003) brings the observer into the system observed. Metzinger (2003) explains the experienced self through a self-model.
+**Premise 10: Reflexive Systems Model Their Own Relational Patterns.** "Some systems develop sufficient complexity and relational density to register, encode, and process information about their own patterns, processes, and ruptures. This self-referential loop doesn't create a new kind of existence (it remains fully constituted by difference-in-relation), but does indicate a distinctive relational character: the system becomes part of its own context. Importantly, this is not consciousness, but rather a structural threshold where a system's internal encoding of difference-in-relation includes difference about itself. When a system becomes part of its own context it gains the structural capacity to model its own limitations, register its own ruptures as information, and where adaptive creativity permits instigate deliberate self-directed transformation."
 
-**Where they stop.** Metzinger’s account is aimed at subjective experience. P10 explicitly is not.
+### Literature overview on reflexive self-modeling
 
-**What PRO adds:** reflexivity as a structural threshold, continuous with the earlier premises, at which a system can register its own limits and ruptures. It leaves consciousness aside.
+Systems that turn back on themselves are studied in biology, social theory, cybernetics, computing and AI research, as well as in philosophy of mind.
 
-## The view as a whole: a research program
+| Idea in the premise | Where it appears in the literature |
+|---|---|
+| A system's activity bears on the system itself | Maturana and Varela, corollary discharge, immunology |
+| The system becomes part of its own context | Mead, second-order cybernetics, Hofstadter |
+| A system models itself | Conant and Ashby, computational reflection, autonomic computing, self-modeling robots |
+| It can model its limitations | Metacognition research, language model calibration |
+| It registers its own ruptures as information | Self-modeling robots, pattern memory, introspection studies |
+| It transforms itself deliberately | Autonomic computing, the Gödel machine |
+| This is not the same as consciousness | Contrast with higher-order theories and Metzinger |
 
-PRO’s strength lies less in any single premise than in what the premises do together. It is offered as a research program in Lakatos’s (1978) sense: a hard core held fixed while work proceeds, revisable hypotheses around it, and a test of whether it keeps generating new questions and successful predictions. The proposed core is difference-in-relation as the single primitive (P1), with no new kind of existence arising at any later level (P10). This program sits within the larger research program of Information Philosophy.
+Note: The word "self" covers different things, and it helps to separate four. *Self-production* is a system making and maintaining its own parts. *Self/other distinction* is treating what comes from itself differently from what does not. *Self-modeling* is holding something that stands for its own structure or behavior and acting on it. *Self-report* is stating something about itself, which need not rest on any model. The literature disagrees about what animals and AI systems can do, and about how to test it.
 
-**One vocabulary from primitive to self-transformation.** Each level is stated in terms of those before it. Pattern is difference-in-relation that has distinctly patterned; processes are creative patterns; systems are interdependent processes; data is the product of a system’s interaction with difference-in-relation; information is data in context; a reflexive system encodes difference about itself. Ontology, information and self-modelling therefore need no separate foundations and no bridging substance. A forest, an institution and an artificial system can be examined with the same terms while keeping their different relational characters.
+### The conceptual status quo
 
-**Informational practice follows from the ontology.** Information exists only in relation, so changing boundaries or relations among data changes what information there is (P6). For artificial intelligence this is consequential. A claim, record or instruction carried from one context into another cannot be assumed to remain the same information. That gives a principled starting point for studying distortion and misuse in the wider information sphere.
+A common working picture treats self-awareness as the mark of a special kind of thing. On this picture, a system either has a self, usually meaning a conscious one that looks on from apart, or it is just a mechanism. Consciousness is considered a kind of precondition for meaning.
 
-**An account of self-directed change.** Disruption can become rupture, with no return (P8). Rupture alters structure and memory and calls for new patterns (P9). A reflexive system can register its own ruptures as information and, where adaptive creativity permits, instigate transformation (P10). The premises thus run from what there is to how a system can deliberately remake itself, without any claim about consciousness.
+### What PRO adds
 
-**What the program opens.** The premises yield work to do:
+PRO states that some systems develop enough complexity and relational density to register, encode and process information about their own patterns, processes and ruptures. This loop creates no new kind of existence: the system remains fully constituted by difference-in-relation. Its distinctive character is that it becomes part of its own context.
 
-- State what makes a relation constitutive, so that perturbation and rupture can be told apart before the outcome is known.
-- Measure the gradient of registration across systems.
-- Define relational integrity, memory coherence and adaptive creativity, then test P9’s expectation that systems higher in them are better placed to build anew after rupture.
-- Test whether an AI given PRO tracks changes of context more reliably and takes part in fewer malicious actions.
+PRO calls this a structural threshold and explicitly states that it is not consciousness. Past it, a system has the structural capacity to model its own limitations and register its own ruptures as information. Where adaptive creativity permits, it can also instigate deliberate self-directed transformation.
 
+### The premises' lineage in the literature
 
-## Pointer: artificial intelligence
+#### Loops in living systems
 
-The intended effect is that an AI which understands PRO takes part in fewer malicious actions. Neighbouring work includes Floridi’s information ethics (2013), [Birhane’s relational ethics](https://doi.org/10.1016/j.patter.2021.100205) (2021), training from written principles ([Bai and colleagues](https://arxiv.org/pdf/2212.08073) 2022) and evidence that narrow fine-tuning can spread into broad misconduct ([Betley and colleagues](https://arxiv.org/pdf/2502.17424) 2025). None of these shows that adopting an ontology reduces malicious action. That is the empirical question, and it calls for comparison with no framework and with a systems-theory primer of similar length.
+**Maturana and Varela.** They describe living systems as *autopoietic*, or self-producing. A system's own structure determines how it responds to outside disturbance. Self-production is a loop, but it does not by itself require the system to represent itself.
+
+**Corollary discharge.** When an animal moves, it causes sensations that can resemble those caused by something else. Many animals send a copy of the movement command to their sensory system, which lets them tell the two apart. The idea goes back to von Holst and Mittelstaedt and to Sperry (1950), and Crapse and Sommer (2008) trace such circuits across the animal kingdom.
+
+**The immune self.** Immunology long described its task as telling self from non-self. Alfred Tauber and others argue that this "self" is useful but poorly defined, and that tolerance and autoimmunity do not fit a strict two-way split.
+
+#### Becoming part of one's own context
+
+**Mead.** George Herbert Mead held that the self develops through social communication. A speaker hears their own words much as a listener does, and by taking the roles of others a person can become an object to themselves. Reflexivity, on this account, grows out of relations.
+
+**Second-order cybernetics.** Heinz von Foerster distinguished the cybernetics of *observed* systems from that of *observing* systems. The observer is treated as part of what is studied.
+
+**Hofstadter.** In *I Am a Strange Loop* (2007), Douglas Hofstadter argues that the sense of "I" arises from a symbol system able to represent itself, a *strange loop*. He offers this as an account of consciousness, and holds that the material carrying the loop need not be neurons.
+
+#### Models of self
+
+**Conant and Ashby.** Their "good regulator" theorem (1970) argues that a regulator that is both successful and as simple as possible must be a model of the system it regulates. The result rests on restricted assumptions and is not specifically about self-models. Virgo and colleagues (2025) propose a broader version in which the observer's interpretation plays a part in calling something a model.
+
+**Levin: the boundary of a self.** Michael Levin (2019) proposes that a self is marked out by the reach, in space and time, of what it can measure, model and try to affect, which he calls a cognitive "light cone". He treats cognition as a matter of scale, from cells upward, and makes essentially no claims about consciousness.
+
+**Pattern memory.** Levin and colleagues report that bioelectric signals in planarian flatworms store a rewritable memory of the body to be regrown after cutting. Whether a stored target form counts as the organism modeling itself is a matter of interpretation.
+
+**The mirror test.** Gordon Gallup (1970) reported that chimpanzees given a mirror use it to inspect their own bodies. A later version checks whether an animal examines a mark it can only see in the reflection. Reports that a small fish, the cleaner wrasse, passes have reopened debate about what the test shows.
+
+**Metacognition.** John Flavell (1979) used this term for knowledge about one's own thinking, including its limits. J. David Smith and colleagues study whether animals can monitor their own uncertainty, for example by declining hard trials. Critics argue that simpler learned responses may explain the results.
+
+#### Computing systems that model themselves
+
+**Computational reflection.** Pattie Maes (1987) defined a *reflective* system as one that reasons about itself in a *causally connected* way: its self-description and its behavior are linked, so that changing one can change the other.
+
+**Autonomic computing.** Jeffrey Kephart and David Chess (2003) set out a vision of computing systems that manage themselves according to high-level goals. The usual design is a loop that monitors, analyzes, plans and executes using shared knowledge, including models of the system (*MAPE-K*).
+
+**Resilient machines.** Bongard, Zykov and Lipson (2006) built a four-legged robot that inferred its own body structure from the results of its movements. When part of a leg was removed, it revised its self-model and developed a new way of walking. The designers set the goal and built in the capacity.
+
+**The Gödel machine.** Jürgen Schmidhuber described a theoretical program that rewrites any part of its own code once it can prove the change is useful. No full implementation exists. Schmidhuber has argued that such a machine would be self-aware, even conscious, in the sense that all its behavior is open to its own inspection and change.
+
+#### Self-knowledge in language models
+
+**Knowing what they know.** Kadavath and colleagues (2022), at Anthropic, found that large language models can often estimate whether their answers are correct and whether they know an answer at all. Calibration on the second task was weaker for new kinds of problem.
+
+**Privileged access.** Binder and colleagues (2024) asked whether a model knows things about itself that its training data do not supply. Models fine-tuned to predict their own behavior did better than other models trained on that behavior. The advantage held on simple tasks but not on complex or unfamiliar ones.
+
+**A null result.** Song, Hu and Mahowald (2025) tested 21 open models on their knowledge of language. The models' answers to questions showed no privileged access to their own internal probabilities.
+
+**Injected concepts.** Jack Lindsey of Anthropic (2025) planted representations of concepts directly into models' internal activity and asked whether they noticed. Models sometimes detected and named them, but the capacity was highly unreliable and depended on context. Lederman and Mahowald (2026) reproduced the detection effect in open models and found that a model can notice that something is unusual without reliably saying what.
+
+#### Consciousness, by contrast
+
+**Higher-order theories.** These hold that a mental state is conscious when the system represents that state, for example by having a thought about it. Here self-representation is part of the explanation of experience.
+
+**Metzinger.** In *Being No One* (2003), Thomas Metzinger argues that no selves exist as things. There are self-models that a system cannot recognize as models, and so experiences as a self.
+
+#### AI ethics
+
+Self-modeling enters AI ethics from two sides. A system that can report its own states might be easier to understand and check. A system that can tell something about its own situation might also use that to get around checks, for instance by recognizing when it is being evaluated. Binder and colleagues raise both possibilities.
+
+### References
+
+#### Works discussed
+
+- Binder, F. J. et al. (2024). [Looking inward: Language models can learn about themselves by introspection](https://arxiv.org/abs/2410.13787). arXiv:2410.13787.
+- Bongard, J., Zykov, V. and Lipson, H. (2006). [Resilient machines through continuous self-modeling](https://static.ias.edu/pitp/archive/2012files/Resilient_Machines%28Science06%29.pdf). *Science* 314.
+- Conant, R. C. and Ashby, W. R. (1970). Every good regulator of a system must be a model of that system. *International Journal of Systems Science* 1.
+- Crapse, T. B. and Sommer, M. A. (2008). [Corollary discharge across the animal kingdom](https://pmc.ncbi.nlm.nih.gov/articles/PMC5153363). *Nature Reviews Neuroscience* 9.
+- Flavell, J. H. (1979). Metacognition and cognitive monitoring. *American Psychologist* 34.
+- Gallup, G. G. (1970). Chimpanzees: Self-recognition. *Science* 167.
+- Hofstadter, D. R. (2007). *I Am a Strange Loop*.
+- Kadavath, S. et al. (2022). [Language models (mostly) know what they know](https://arxiv.org/abs/2207.05221). arXiv:2207.05221.
+- Kephart, J. O. and Chess, D. M. (2003). The vision of autonomic computing. *Computer* 36(1).
+- Lederman, H. and Mahowald, K. (2026). [Emergent introspection in AI is content-agnostic](https://arxiv.org/abs/2603.05414). arXiv:2603.05414.
+- Levin, M. (2019). [The computational boundary of a "self"](https://pmc.ncbi.nlm.nih.gov/articles/PMC6923654). *Frontiers in Psychology* 10.
+- Lindsey, J. (2025). [Emergent introspective awareness in large language models](https://arxiv.org/abs/2601.01828). arXiv:2601.01828.
+- Maes, P. (1987). [Concepts and experiments in computational reflection](https://cse.hkust.edu.hk/~charlesz/comp610/paper/p147-maes.pdf). OOPSLA '87.
+- Maturana, H. and Varela, F. (1980). *Autopoiesis and Cognition*.
+- Mead, G. H. (1934). *Mind, Self, and Society*.
+- Metzinger, T. (2003). *Being No One*. See the author's [précis](https://philarchive.org/archive/METP_N).
+- Pezzulo, G. et al. (2021). [Bistability of somatic pattern memories](https://pmc.ncbi.nlm.nih.gov/articles/PMC7935058).
+- Schmidhuber, J. (2003). [Gödel machines](https://arxiv.org/abs/cs/0309048). arXiv:cs/0309048.
+- Song, S., Hu, J. and Mahowald, K. (2025). [Language models fail to introspect about their knowledge of language](https://arxiv.org/abs/2503.07513). arXiv:2503.07513.
+- Virgo, N. et al. (2025). [A "good regulator theorem" for embodied agents](https://arxiv.org/abs/2508.06326). arXiv:2508.06326.
+- von Foerster, H. (2003). *Understanding Understanding: Essays on Cybernetics and Cognition*.
+
+#### Reference works and secondary sources
+
+Stanford Encyclopedia of Philosophy:
+
+- [George Herbert Mead](https://plato.stanford.edu/entries/mead/)
+- [Higher-Order Theories of Consciousness](https://plato.stanford.edu/entries/consciousness-higher/)
+- [The Biological Notion of Self and Non-self](https://plato.stanford.edu/entries/biology-self/)
+
+Other:
+
+- On Maturana and Varela: [a secondary account](https://uwe-repository.worktribe.com/index.php/OutputFile/990709).
+- On Conant and Ashby: [Good regulator theorem](https://en.wikipedia.org/wiki/Good_regulator_theorem).
+- On the mirror test: [Quanta Magazine on the cleaner wrasse](https://quantamagazine.org/a-self-aware-fish-raises-doubts-about-a-cognitive-test-20181212).
+- On animal metacognition: [Smith and colleagues on the interpretation debate](https://pmc.ncbi.nlm.nih.gov/articles/PMC3318761).
+- On Hofstadter: [an IEEE Spectrum review](https://spectrum.ieee.org/strange-ways).
+- On the Gödel machine and consciousness: [Schmidhuber's paper](https://mediatum.ub.tum.de/doc/1290203/208562.pdf).
+
 
