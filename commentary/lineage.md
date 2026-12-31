@@ -92,7 +92,6 @@ A pattern is distinct because of how it differs from and relates to other patter
 
 **Living patterns.** Capra identifies a common pattern of organisation in living systems, marked by feedback and self-organisation. Alexander describes "living structure" built from centres that strengthen one another. Levin, a biologist, proposes that patterns of behaviour and body form come from a structured, non-physical space, which he calls *Platonic space*.
 
-
 ### References for Premises 1 and 2
 
 #### Works discussed
@@ -451,8 +450,7 @@ Other:
 - On Luhmann: Leydesdorff, L. [Mutual redundancies in inter-human communication systems](https://arxiv.org/pdf/1301.6849).
 - On Maturana and Varela: [a chapter on autopoiesis and information](https://rd.springer.com/content/pdf/10.1007/978-0-387-35489-7_21.pdf).
 
-
-## Premises 8–9: rupture and adaptation
+## Premises 8 and 9: rupture and adaptation
 
 **Premise 8: Disruption can cause Relational Rupture.** "Patterns, processes, and systems-in-relation exist against a background of inevitable entropic drift: the continuous dissipation of relational patterns. They can also disrupt each other through incoherence, intentional, or unintentional destruction. Some disruptions are perturbations, absorbed by existing relational patterns without constitutive change. Rupture, however, occurs when disruption exceeds the system's capacity to absorb it as a perturbation. It is a break in constitutive relational patterns of the system. The system is now differently configured. There is no return to the pre-rupture state."
 
@@ -621,7 +619,6 @@ Other:
 - On Janoff-Bulman: [a study of the theory](https://digitalcommons.lib.uconn.edu/dissertations/AAI3447452/) (record).
 - On McEwen: [a secondary account of allostatic load](https://scholarsrepository.llu.edu/cgi/viewcontent.cgi?article=2672&context=etd).
 - On the adaptive cycle: [Panarchy: ripples of a boundary concept](https://arxiv.org/pdf/2012.14312).
-- On Hawaiian lava: USGS Volcano Watch on [primary succession](https://www.usgs.gov/news/volcano-watch-lava-flow-forest-primary-succession), [ʻōhiʻa lehua](https://www.usgs.gov/observatories/hvo/news/volcano-watch-lava-loving-ohia-lehua-pioneer-plant-peril) and [kīpuka](https://www.usgs.gov/news/volcano-watch-forested-kipuka-mauna-loa-are-important-oases-life).
 - On Gestalt therapy: [SAGE encyclopedia entry](https://sk.sagepub.com/ency/edvol/embed/the-sage-encyclopedia-of-theory-in-counseling-and-psychotherapy/chpt/gestalt-therapy).
 
 ## Premise 10: reflexive systems
@@ -714,7 +711,7 @@ PRO calls this a structural threshold and explicitly states that it is not consc
 
 Self-modeling enters AI ethics from two sides. A system that can report its own states might be easier to understand and check. A system that can tell something about its own situation might also use that to get around checks, for instance by recognizing when it is being evaluated. Binder and colleagues raise both possibilities.
 
-### References
+### References for Premise 10
 
 #### Works discussed
 
@@ -756,5 +753,3 @@ Other:
 - On animal metacognition: [Smith and colleagues on the interpretation debate](https://pmc.ncbi.nlm.nih.gov/articles/PMC3318761).
 - On Hofstadter: [an IEEE Spectrum review](https://spectrum.ieee.org/strange-ways).
 - On the Gödel machine and consciousness: [Schmidhuber's paper](https://mediatum.ub.tum.de/doc/1290203/208562.pdf).
-
-
