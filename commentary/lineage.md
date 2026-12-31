@@ -13,11 +13,11 @@ For each cluster of premises, this review identifies some of the intellectual in
 
 **Premise 2: Difference-in-Relation Patterns Distinctively.** "Pattern-in-relation is Difference-in-relation that has distinctly patterned. Each pattern has its own relational character, i.e. its own signature of how differences organize in relation. What makes a pattern distinct is not an intrinsic property of that pattern, rather it is how it differs from and relates to other patterns."
 
-### The conceptual status quo
+### Substance: The conceptual status quo
 
 The common starting point in Western philosophy is *substance*: a basic thing that does not depend on or rest on something further, holds properties, and persists through change. Aristotle is the classic source. In the *Categories*, individual things such as a particular person or horse are the most basic, and relations are listed as a separate category. 
 
-### literature overview on difference and relation
+### Literature overview on difference and relation
 
 Existing critiques of substance tend to favor difference or relations. Though, some try to combine them as separate concepts.
 
@@ -27,6 +27,14 @@ Existing critiques of substance tend to favor difference or relations. Though, s
 | Relation is basic, or cannot be reduced away | Peirce, Russell, Cassirer, structural realism, Rovelli, Indigenous relational thought |
 | Difference and relation belong together | Heraclitus, Daoism, Madhyamaka, Huayan, Simondon, Floridi, Barad |
 | Pattern is something to study in its own right | Saussure, Whitehead, Spencer-Brown, Bateson, Dennett, Ladyman and Ross, Capra, Alexander, Levin |
+
+### What PRO adds
+
+Premises 1 and 2 take *difference-in-relation* as a single ontological primitive: the starting point of the account of what exists, not defined in terms of anything more basic. Difference is not one basic kind among several, and it is not paired with relation as two things on equal footing or as a relation plus the items in it. No items, and no stage before relation, come first. The primitive covers difference of any kind, not only opposites, and is stated as a claim about reality.
+
+A pattern is distinct because of how it differs from and relates to other patterns, not because of an intrinsic property. This applies to patterns in general, living or not, and not only to signs. It does not depend on anyone drawing a distinction, on a measuring apparatus, or on a separate store or space of forms.
+
+### The premises' lineage in the literature
 
 #### Difference
 
@@ -52,7 +60,7 @@ Existing critiques of substance tend to favor difference or relations. Though, s
 
 **Rovelli.** Rovelli's *relational quantum mechanics* holds that a physical quantity has a value only when one system interacts with another, and only relative to that other system. "System" here means any physical system; no conscious observer is needed. His book *Helgoland* draws on the Buddhist philosopher Nāgārjuna to develop the wider picture: objects exist through their interactions.
 
-**Indigenous relational thought.** These are distinct traditions with their own authority, not early versions of the Western views above. Wilson (2008), an Opaskwayak Cree scholar, describes relationships as what reality consists of, and holds that knowing something brings responsibilities to it. Watts (2013), drawing on Haudenosaunee and Anishnaabe traditions, describes *Place-Thought*, in which land and thinking were never separate. Todd (2016) criticises scholars who use such ideas without crediting Indigenous thinkers.
+**Indigenous relational thought.** These are distinct traditions with their own authority, not early versions of the Western views above. Wilson (2008), an Opaskwayak Cree scholar, describes relationships as what reality consists of, and holds that knowing something brings responsibilities to it. Watts (2013), drawing on Haudenosaunee and Anishnaabe traditions, describes *Place-Thought*, in which land and thinking were never separate. 
 
 #### Difference and relation together
 
@@ -84,15 +92,10 @@ Existing critiques of substance tend to favor difference or relations. Though, s
 
 **Living patterns.** Capra identifies a common pattern of organisation in living systems, marked by feedback and self-organisation. Alexander describes "living structure" built from centres that strengthen one another. Levin, a biologist, proposes that patterns of behaviour and body form come from a structured, non-physical space, which he calls *Platonic space*.
 
-### What PRO adds
 
-Premises 1 and 2 take *difference-in-relation* as a single ontological primitive: the starting point of the account of what exists, not defined in terms of anything more basic. Difference is not one basic kind among several, and it is not paired with relation as two things on equal footing or as a relation plus the items in it. No items, and no stage before relation, come first. The primitive covers difference of any kind, not only opposites, and is stated as a claim about reality.
+### References
 
-A pattern is distinct because of how it differs from and relates to other patterns, not because of an intrinsic property. This applies to patterns in general, living or not, and not only to signs. It does not depend on anyone drawing a distinction, on a measuring apparatus, or on a separate store or space of forms.
-
-## References
-
-### Works discussed
+#### Works discussed
 
 - Alexander, C. (2002–2004). [*The Nature of Order*](https://en.wikipedia.org/wiki/The_Nature_of_Order) (overview).
 - Aristotle. *Categories*.
@@ -116,7 +119,7 @@ A pattern is distinct because of how it differs from and relates to other patter
 - Watts, V. (2013). [Indigenous Place-Thought and agency](https://experts.mcmaster.ca/scholarly-works/1504109). *Decolonization* 2(1): 20–34.
 - Wilson, S. (2008). [*Research Is Ceremony*](https://fernwoodpublishing.ca/Research-Is-Ceremony-Shawn-Wilson). Fernwood (publisher's page).
 
-### Reference works and secondary sources
+#### Reference works and secondary sources
 
 *Stanford Encyclopedia of Philosophy*:
 
@@ -145,15 +148,149 @@ Other:
 - [Gottfried Leibniz: Metaphysics](https://iep.utm.edu/page/leib-met). *Internet Encyclopedia of Philosophy*.
 - On Simondon: [Synthetic cognitive development](https://arxiv.org/pdf/1411.0159), section on the preindividual.
 
+## Premises 3 and 4: process and systems
+
+**Premise 3: Process is Creative Pattern in Relation.** "Relational patterns are not fixed or static. They can dissipate or be disrupted, but can also reinforce through continued relation. Processes are patterns-in-relation that create novel relations, irreducible to their constituents, through relational interaction."
+
+**Premise 4: Systems are Processes-in-Relation.** "Processes are in relation. They create and disrupt in relation to other processes. When processes-in-relation become interdependent, they form systems. Systems exist in relation to other systems (Systems-in-relation) that are constantly negotiating their own boundaries through the very interdependencies that constitute them, which includes the Systems-of-systems-in-relation of which they are a part. A robust system has capacity to maintain coherence of relational memory across the constant of change and creatively adapt when interdependencies are ruptured."
+
+### Static and reducable: The conceptual status quo
+
+A familiar way to explain change is to start with a thing that stays the same while its features change. Aristotle is the classic source: he analyses change as something potential in a subject becoming actual, and the subject persists through it. Again a reference to a substance ontology, we explain a complex whole by breaking it into parts, describing each part, and then add any connections. Systems are bounded and connections are assumed stable.
 
 
-## Premises 3–4: process and systems
+### Literature overview on process and systems
 
-**Who supplies it.** Whitehead (1929) and Rescher (1996) give priority to an ongoing becoming in a living universe. Simondon (trans. 2020) explains individuals through individuation. Nicholson and Dupré (2018) carry processism into biology. Prigogine and Stengers (1984) treat order arising far from equilibrium. Maturana and Varela (1980) describe self-producing living systems, and Luhmann (1984) extends self-production to social systems.
+| Idea in the premises | Where it appears in the literature |
+|---|---|
+| How to understand change and process | Heraclitus, Aristotle, Buddhist thought, Bergson, Whitehead, Rovelli, Simondon, process biology |
+| Whether wholes or interactions produce something new | Bergson, Whitehead, Deleuze, the British emergentists, contemporary emergence theory, Prigogine, Kauffman |
+| What makes a system and where its boundaries lie | Kant, systems theory and cybernetics, Simon, Maturana and Varela, Luhmann, Bateson, Capra, Floridi, Deacon, Juarrero, Indigenous relational thought |
+| Systems keep memory, absorb disturbance and adapt | Ashby, Holling, Levin |
 
-**Where they stop.** Process philosophy does not give priority to relations, and Harman (2009) argues that relationism cannot account for objects. Accounts of self-producing systems are theories of particular kinds of systems more than general ontologies.
 
-**What PRO adds:** one line of derivation from primitive to pattern, process and nested system, with boundaries negotiated through the interdependencies that constitute them. Process is inherently creative.
+### What PRO adds
+
+Premise 3 defines *processes* as patterns-in-relation that create novel relations through relational interaction. What is new is described as relations, and those relations are irreducible to their constituents. Patterns are not fixed: they can dissipate, be disrupted or reinforce through continued relation.
+
+Premise 4 defines *systems* as formed when processes-in-relation become interdependent. Systems are themselves in relation, including as parts of systems of systems, and they negotiate their boundaries through the same interdependencies that constitute them. Robustness is the capacity to maintain coherence of relational memory through change and to adapt creatively when interdependencies are ruptured.
+
+### The premises lineage in the literature
+
+#### Change and process
+
+**Heraclitus and Aristotle.** Heraclitus is associated with the idea that things are in flux, and that some things stay the same only by changing. Scholars dispute the details. Aristotle, as above, explains change through a subject that persists and has potentials it can realise.
+
+**Buddhist thought.** *Dependent arising* is the teaching that things come about only in dependence on conditions. Nāgārjuna's Madhyamaka school draws the conclusion that nothing has an independent nature of its own. The Chinese Huayan school holds that each thing includes all the others.
+
+**Bergson.** In *Creative Evolution* (1907), Bergson argues that life must be understood as creation. If each stage were already contained in the one before, or fixed in advance by a goal, nothing truly new could happen. He links this to *duration* (lived, continuous time) and to an original *vital impulse* (*élan vital*).
+
+**Whitehead.** For Whitehead, the basic units of reality are brief events called *actual occasions*. *Creativity* is his ultimate principle: many past things come together in one new occasion, which then joins the many. In his words, "The many become one, and are increased by one." His system also includes *eternal objects*, roughly timeless forms or qualities that occasions take up.
+
+**Rovelli.** In Rovelli's *relational quantum mechanics*, a physical quantity has a value only when one physical system interacts with another, and only relative to that other system. His book *Helgoland* draws the wider picture that objects exist through their interactions.
+
+**Simondon.** Simondon argues that we should explain how individuals come to be instead of assuming them. Individuation starts from a *preindividual* condition that is *metastable*: stable for now but holding tensions that can resolve into new structure. The individual does not use up all of this potential, so change can continue.
+
+**Process biology.** In *Everything Flows* (2018), Nicholson and Dupré argue that the living world is a hierarchy of processes, held stable at different timescales. On this view even organisms are better understood as processes than as things.
+
+#### Novelty and emergence
+
+*Emergence* is the idea that a whole can have properties that are new compared with those of its parts.
+
+**The British emergentists.** J. S. Mill (1843) contrasted two kinds of combined cause. In some, the effect is the sum of what each cause would do alone, as with forces in mechanics. In others, as in chemical reactions, it is not. G. H. Lewes gave the word "emergence" its philosophical sense in 1875. In the 1920s, Samuel Alexander and C. Lloyd Morgan described levels of reality with new qualities, though readers differ on how strong Alexander's version is. C. D. Broad (1925) held that an emergent property could not be deduced, even in theory, from complete knowledge of the parts taken separately or in other arrangements.
+
+**Deleuze.** Following Bergson, Deleuze contrasts realising a *possibility* with actualising the *virtual*. A possibility is like a finished design waiting to be built. The virtual is real but open, and making it actual creates something that did not already exist in that form.
+
+**Weak and strong emergence.** Philosophers now usually separate two versions. *Weak* emergence is compatible with everything being physical and with every physical effect having a physical cause. Bedau's version covers behaviour that follows from the small-scale facts but can only be worked out by running through them, much like a simulation with no shortcut. *Strong* emergence goes further and usually posits new powers or laws. Kim argues that such higher-level causes are redundant, because the physical level already does the causing. Defenders answer in several ways, some by rejecting his premises about physical causes and others by denying that the two levels compete.
+
+**Emergence in the sciences.** The physicist P. W. Anderson (1972) argued that being able to reduce things to fundamental laws does not mean we can rebuild their large-scale behaviour from those laws. Prigogine showed that systems far from equilibrium can form ordered *dissipative structures*, which exist only in exchange with their surroundings. This work won the 1977 Nobel Prize in Chemistry. Kauffman, with colleagues, argues that the evolving biosphere creates possibilities that cannot be listed in advance.
+
+#### Systems and boundaries
+
+**Kant.** Kant describes an organism as a whole whose parts produce and maintain one another. He presents this as a principle for how we must judge living things, not as a proven fact about nature.
+
+**Systems theory and cybernetics.** Von Bertalanffy's *general system theory* sought principles that apply to systems of many kinds. *Cybernetics*, associated with Wiener and Ashby, studies feedback and regulation in animals and machines.
+
+**Simon.** In "The Architecture of Complexity" (1962), Simon argues that complex systems are often hierarchies of subsystems. Many are *nearly decomposable*: interaction inside a subsystem is much stronger than interaction between subsystems, as in loosely coupled modules. He accepts reduction in principle while treating the whole as more than the sum of its parts in practice.
+
+**Maturana and Varela.** An *autopoietic* (self-producing) system is a network of processes that makes the components that keep the network going, including its boundary. They separate *organisation*, which must persist for the system to remain what it is, from *structure*, which can change. *Structural coupling* is their term for the mutual adjustment of a system and its surroundings.
+
+**Luhmann.** Luhmann applied autopoiesis to societies, treating social systems as systems of communications rather than of people. Maturana rejected this reading of the idea.
+
+**Bateson.** In *Mind and Nature* (1979), Bateson looks for "the pattern which connects" living things, such as the crab and the lobster. He sets out criteria for a mental process and treats learning and evolution as parallel processes that combine random variation with selection.
+
+**Capra.** Capra brings together systems theory, dissipative structures, autopoiesis and the Santiago theory of cognition (Maturana and Varela's account of living as knowing). He treats the network as the basic pattern of organisation of living systems.
+
+**Floridi.** Floridi's *method of levels of abstraction* says that what we can claim exists in a system depends on which features we choose to observe. The same system can be described at several levels, much like the layers of a software stack.
+
+**Deacon and Juarrero.** A *constraint* is a limit on what can happen. Deacon's *Incomplete Nature* (2011) argues that constraints, understood through what they exclude, are central to the emergence of life and mind. Juarrero's *Context Changes Everything* (2023) argues that constraints act as causes: *enabling* constraints produce coherence and *constitutive* constraints maintain it. She grounds identity in interdependencies, not in inner essences.
+
+**Indigenous relational thought.** Wilson (2008) describes relationships among people, land, and ideas as what reality consists of and holds that these relationships carry responsibilities that he calls *relational accountability*.
+
+#### Memory, resilience and adaptation
+
+**Ashby.** His *law of requisite variety* says, roughly, that a controller can only handle as many kinds of disturbance as it has distinct responses to match them.
+
+**Holling.** Holling (1973) separated two ideas. *Stability* is returning to an equilibrium after a disturbance. *Resilience* is the persistence of a system's relationships: how much change it can absorb and still hold together. A system can be resilient while fluctuating widely.
+
+**Levin.** Levin, a biologist, argues that a self is better seen as a process than a thing. In "Self-Improvising Memory" (2024), he proposes that memory preserves what matters (*salience*) more than an exact copy (*fidelity*), and that memories are reinterpreted as the self changes. He applies this from cells to societies and describes life as nested agents at many scales. In related work, he proposes that patterns of behaviour and body form come from a non-physical *Platonic space*.
+
+### References
+
+#### Works discussed
+
+- Alexander, S. (1920). *Space, Time, and Deity*.
+- Anderson, P. W. (1972). More is different. *Science* 177: 393–396.
+- Aristotle. *Physics*.
+- Ashby, W. R. (1956). *An Introduction to Cybernetics*.
+- Bateson, G. (1979). *Mind and Nature: A Necessary Unity*.
+- Bergson, H. (1907). *Creative Evolution*.
+- Bertalanffy, L. von (1968). *General System Theory*.
+- Broad, C. D. (1925). *The Mind and Its Place in Nature*.
+- Capra, F. (2015). The systems view of life. *Cosmos and History* 11(2).
+- Deacon, T. W. (2011). *Incomplete Nature*. Norton. See [a review in *Nature*](https://www.nature.com/articles/480318a.pdf).
+- Deleuze, G. (1968). *Difference and Repetition*.
+- Floridi, L. (2008). [A defence of informational structural realism](https://core.ac.uk/download/1637934.pdf). *Synthese* 161.
+- Holling, C. S. (1973). [Resilience and stability of ecological systems](https://pure.iiasa.ac.at/id/eprint/26/7/RP-73-003.pdf).
+- Juarrero, A. (2023). [*Context Changes Everything*](https://mitpress.mit.edu/9780262545662/context-changes-everything/). MIT Press (publisher's page).
+- Kant, I. *Critique of the Power of Judgment*.
+- Kauffman, S. and Roli, A. (2023). [A third transition in science?](https://pmc.ncbi.nlm.nih.gov/articles/PMC10102722) *Interface Focus* 13(3).
+- Levin, M. (2024). [Self-improvising memory](https://mdpi.com/1099-4300/26/6/481). *Entropy* 26(6): 481.
+- Levin, M. "Ingressing Minds". *Philosophies*. See [*Quanta* coverage](https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/).
+- Luhmann, N. *Social Systems*.
+- Maturana, H. and Varela, F. *Autopoiesis and Cognition: The Realization of the Living*.
+- Mill, J. S. (1843). *A System of Logic*.
+- Morgan, C. L. (1923). [*Emergent Evolution*](https://archive.org/download/emergentevolutio00morg_0/emergentevolutio00morg_0.pdf).
+- Nicholson, D. J. and Dupré, J., eds. (2018). [*Everything Flows*](https://library.oapen.org/handle/20.500.12657/29752). Oxford University Press.
+- Rovelli, C. (2021). *Helgoland*. See [Templeton Foundation account](https://www.templeton.org/?p=78609).
+- Simon, H. A. (1962). [The architecture of complexity](https://pdodds.w3.uvm.edu/research/papers/others/1962/simon1962a.pdf). *Proceedings of the American Philosophical Society* 106(6).
+- Whitehead, A. N. (1929). *Process and Reality*.
+- Wiener, N. (1948). *Cybernetics*.
+- Wilson, S. (2008). [*Research Is Ceremony*](https://fernwoodpublishing.ca/Research-Is-Ceremony-Shawn-Wilson). Fernwood (publisher's page).
+
+#### Reference works and secondary sources
+
+*Stanford Encyclopedia of Philosophy*:
+
+- [Aristotle's Natural Philosophy](https://plato.stanford.edu/entries/aristotle-natphil/)
+- [Henri Bergson](https://plato.stanford.edu/entries/bergson/)
+- [Gilles Deleuze](https://plato.stanford.edu/entries/deleuze/)
+- [Emergent Properties](https://plato.stanford.edu/entries/properties-emergent/)
+- [Heraclitus](https://plato.stanford.edu/entries/heraclitus/)
+- [Huayan Buddhism](https://plato.stanford.edu/entries/buddhism-huayan/)
+- [Nāgārjuna](https://plato.stanford.edu/entries/nagarjuna/)
+- [Relational Quantum Mechanics](https://plato.stanford.edu/entries/qm-relational/)
+- [Alfred North Whitehead](https://plato.stanford.edu/entries/whitehead/)
+
+Other:
+
+- [Emergence](https://iep.utm.edu/emergence/). *Internet Encyclopedia of Philosophy*.
+- Nobel Prize in Chemistry 1977: [press release](https://nobelprize.org/prizes/chemistry/1977/press-release).
+- On Deleuze: [On virtuality](https://epochemagazine.org/36/on-virtuality-deleuze-bergson-simondon/).
+- On Kant: [Kant's biological teleology](https://philosophy.berkeley.edu/file/10/Kants_Biological_Teleology.pdf).
+- On Simondon: [On the individuation of quantum mechanical systems](https://arxiv.org/pdf/1604.06775), section on Simondon.
+- On Whitehead: [index of passages on creativity](https://pweb.cc.sophia.ac.jp/process/society/creativi.htm).
+
 
 ## Premises 5–7: data, information and use
 
