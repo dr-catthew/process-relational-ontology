@@ -456,11 +456,179 @@ Other:
 
 ## Premises 8–9: rupture and adaptation
 
-**Who supplies it.** Holling (1973) separates resilience from stability. Scheffer and colleagues (2001) analyse abrupt shifts between ecosystem states. [Bengtsson and colleagues](https://www.doi.org/10.1579/0044-7447-32.6.389) (2003) name the resources for reorganisation *ecological memory*.
+**Premise 8: Disruption can cause Relational Rupture.** "Patterns, processes, and systems-in-relation exist against a background of inevitable entropic drift: the continuous dissipation of relational patterns. They can also disrupt each other through incoherence, intentional, or unintentional destruction. Some disruptions are perturbations, absorbed by existing relational patterns without constitutive change. Rupture, however, occurs when disruption exceeds the system's capacity to absorb it as a perturbation. It is a break in constitutive relational patterns of the system. The system is now differently configured. There is no return to the pre-rupture state."
 
-**Where they stop.** These are accounts of ecosystems, not of being in general.
+**Premise 9: Rupture Forces Creative Adaptation.** "When relational patterns break systems cannot restore what was, they must create novel patterns to reorganize around or face cascading failure as relational disruption propagates through interdependent processes. Rupture fundamentally alters the system's relational structure and memory. Systems with higher relational integrity, memory coherence, and creative adaptability before rupture have stable patterns to draw upon while building something new. Sufficiently complex systems can instigate rupture intentionally, disrupting their own patterns to force creative development and transformation. This capacity is a sophisticated expression of adaptive creativity through reflexive self-modeling."
 
-**What PRO adds:** rupture and relational memory as features of any system-in-relation. 
+### Literature overview on disruption, rupture, and adaptation
+
+The ideas in these two premises appear across physics, ecology, clinical psychology, engineering and AI research, often under different names.
+
+| Idea in the premises | Where it appears in the literature |
+|---|---|
+| Patterns dissipate continually | Thermodynamics, Prigogine, Rovelli |
+| Some disruption is absorbed and some breaks the system | Maturana and Varela, disturbance ecology, Holling |
+| No return to the earlier state | Whitehead, regime shift research, ecosystem collapse |
+| Rupture in persons and communities | Herman, Janoff-Bulman, Bonanno, Erikson, Brave Heart |
+| Failure cascades through dependencies | Perrow, interdependent network theory |
+| New patterns are built after a break | Prigogine, the adaptive cycle, succession ecology, Levin, Herman |
+| Disruption can be deliberate | Gestalt therapy, Bateson, chaos engineering |
+| Breaking and memory in AI systems | Loss of plasticity, model collapse, AI safety research |
+
+Note: these fields do not share one vocabulary. Biology speaks of *perturbation*, ecology of *disturbance*, *regime shift* and *collapse*, clinical work of *stress* and *trauma*, and physics of *dissipation*. The terms are not synonyms. The literature also disagrees, for example on how to define ecosystem collapse, on how to measure growth after trauma and on whether AI model collapse is avoidable.
+
+### The conceptual status quo
+
+A common working picture treats stability as the normal condition and breakdown as an interruption of it. On this picture, a system stays as it is unless something goes wrong, and a successful recovery puts it back the way it was. Engineers will recognize the habit in the language of faults, rollbacks, and restoring from backup.
+
+### What PRO adds
+
+PRO states that patterns, processes and systems-in-relation exist against continuous entropic drift, and that they can also disrupt each other. A disruption is a perturbation when existing relational patterns absorb it without constitutive change. It is a rupture when it exceeds the system's capacity to do so. Rupture breaks constitutive relational patterns, and there is no return to the pre-rupture state.
+
+After a rupture, a system must reorganize around novel patterns or face cascading failure. Rupture alters its relational structure and memory. Relational integrity, memory coherence and creative adaptability held before the break give a system stable patterns to draw upon. Sufficiently complex systems can also instigate rupture intentionally, which PRO treats as an expression of adaptive creativity through reflexive self-modeling.
+
+### The premises' lineage in the literature
+
+#### Entropic drift
+
+**Thermodynamics.** The second law of thermodynamics says that the *entropy* of an isolated system does not decrease. Roughly, energy tends to spread out, and organized patterns that are not maintained run down. The law is statistical and describes physical states.
+
+**Prigogine.** Ilya Prigogine received the 1977 Nobel Prize in Chemistry for work on systems far from equilibrium, especially *dissipative structures*: ordered forms that last only while energy flows through them. When a thin layer of liquid is heated from below, regular convection cells can appear, and they disappear when the heating stops.
+
+**Rovelli.** Carlo Rovelli argues that entropy belongs to the relation between two interacting systems rather than to one system alone. What counts as an increase can therefore depend on how another system couples to it.
+
+#### Perturbation and rupture
+
+**Maturana and Varela.** In their account of living systems, an outside event *perturbs* an organism, and the organism's own structure determines what changes follow. A living system continues as long as its interactions do not destroy the organisation that makes it what it is.
+
+**Disturbance ecology.** Steward Pickett and Peter White (1985) define *disturbance* as a fairly discrete event that disrupts the structure of an ecosystem, community or population and changes its resources or physical environment. Later ecology treats disturbance as a normal force that shapes landscapes at many scales, and has moved away from the picture of a "balance of nature".
+
+**Connell.** Joseph Connell's *intermediate disturbance hypothesis* holds that diversity is highest when disturbance is neither rare and weak nor frequent and severe. It was historically important, but the pattern is far from general and its terms have been criticised as ambiguous.
+
+**Holling.** C. S. Holling's 1973 paper defined ecological *resilience* as a system's capacity to absorb disturbance while keeping its identity. He distinguished this from *stability*, the return to an equilibrium, in a world where a system may have several possible states.
+
+#### No return
+
+**Heraclitus and Whitehead.** Heraclitus is the classic early source for the view that persistence involves change. For Alfred North Whitehead, reality consists of momentary events that "perish" as they are completed. They do not come back, though later events take them up.
+
+**Regime shifts.** Marten Scheffer and colleagues (2001) review ecosystems that respond to gradual change with an abrupt switch to a contrasting state, often after a loss of resilience. Returning conditions to where they were at the switch may not bring the old state back, an effect called *hysteresis*.
+
+**Ecosystem collapse.** David Keith and colleagues (2013) set out the foundations of the IUCN Red List of Ecosystems, treating *collapse* as the ecosystem counterpart of species extinction. A collapsed ecosystem loses much of its biodiversity and its ecological processes are reorganised. Bland and colleagues note that the definition remains hard to apply.
+
+**Chemical reaction.** A reaction breaks some bonds and forms others, and the products can have properties the reactants lacked. Many reactions are reversible, so breaking at this level is not always one-way.
+
+**Zeh and Zurek.** *Decoherence* research, begun by H. Dieter Zeh and developed by Wojciech Zurek, studies how interaction with the environment removes distinctively quantum behaviour and leaves stable states that look classical. One kind of relational structure is lost as the familiar world appears. The interpretation of quantum theory remains disputed.
+
+#### Rupture in persons and communities
+
+**Herman.** Judith Herman's *Trauma and Recovery* (1992) holds that traumatic events overwhelm the ordinary systems of care that give people a sense of control, connection and meaning. Trauma damages the sense of human community, and recovery depends on restored relationship.
+
+**Janoff-Bulman.** Ronnie Janoff-Bulman (1992) proposes that trauma shatters basic assumptions: that the world is benevolent and meaningful, and that the self is worthy. Coping means rebuilding a view of the world that takes the event into account. Tests of the theory have given mixed results.
+
+**McEwen.** Bruce McEwen uses *allostasis* for stability kept through change, and *allostatic load* for the wear that builds up from that effort. Many disruptions, each met in turn, can add up to lasting physiological change.
+
+**Bonanno.** George Bonanno's research finds that people respond very differently to the same kinds of event, and that many keep functioning well. He therefore speaks of *potentially* traumatic events and describes several paths, including resilience, recovery and chronic distress.
+
+**Erikson.** Kai Erikson's study of the 1972 Buffalo Creek flood, *Everything in Its Path* (1976), distinguished harm to an individual mind from *collective trauma*: damage to the ties that bind a community together.
+
+**Brave Heart.** Maria Yellow Horse Brave Heart developed the concept of *historical trauma*: cumulative emotional and psychological wounding over lifetimes and across generations, arising from massive group trauma such as colonization. 
+
+#### Cascading failure
+
+**Perrow.** Charles Perrow's *Normal Accidents* (1984) studies high-risk technologies. He argues that where parts interact in unexpected ways (*interactive complexity*) and failures spread quickly (*tight coupling*), some accidents are to be expected from the structure of the system itself.
+
+**Interdependent networks.** Sergey Buldyrev and colleagues (2010) model networks that depend on one another, such as power and communication systems. Failure in one can disable nodes in the other, which feeds back again. The result can be abrupt collapse after the loss of only a small fraction of nodes.
+
+#### Building after a break
+
+**Prigogine: order through fluctuation.** Far from equilibrium, small fluctuations can grow until a system takes on a new organization. At branch points, which form it takes may not be fixed in advance.
+
+**The adaptive cycle.** Holling, later with Lance Gunderson, described systems moving through growth, conservation, *release* and *reorganisation*. Release is rapid breakdown that frees bound resources. In the larger theory, called *panarchy*, cycles are nested, and slower, larger ones shape how smaller ones reorganise. It is a guiding model rather than a law every system follows.
+
+**Levin: regeneration.** Planarian flatworms regrow parts after being cut. Michael Levin and colleagues report that bioelectric signals store a rewritable "pattern memory" of the body to be rebuilt. Briefly altering it can lastingly change the target, for instance to two heads, without editing the genome.
+
+**Herman: stages of recovery.** Herman describes three stages: establishing safety, remembrance and mourning, and reconnection with ordinary life. She notes that recovery does not move through them in a straight line.
+
+**Posttraumatic growth.** Richard Tedeschi, Lawrence Calhoun and colleagues describe positive psychological change that some people report from struggling with highly challenging events. Not everyone reports it, some who do would still undo the event if they could, and the validity of self-reports is debated.
+
+**Schumpeter and Taleb.** Joseph Schumpeter's *creative destruction* describes economies renewing themselves by dismantling older structures. Nassim Taleb's *antifragility* describes things that gain from disorder, as distinct from merely withstanding it.
+
+#### Deliberate disruption
+
+**Gestalt therapy.** Perls, Hefferline and Goodman's *Gestalt Therapy* (1951) places the self at the *contact boundary* between organism and environment. *Creative adjustment* is its term for how an organism meets its situation. The therapy uses experiments described as "safe emergencies": disruption taken on purpose, with support.
+
+**Bateson.** Gregory Bateson distinguishes levels of learning. At the higher levels, a learner changes the habits through which earlier learning took place. *Learning III*, a deep reorganization of this kind, he treats as rare and potentially disorienting.
+
+**Chaos engineering.** Engineers at Netflix use this name for controlled experiments on a running distributed system, such as deliberately shutting down servers, to find weaknesses and build confidence that it can withstand turbulent conditions (Basiri et al., 2016). The disruption is planned by the people who run the system.
+
+#### Artificial intelligence and AI ethics
+
+**Loss of plasticity.** Shibhansh Dohare and colleagues (2024) show that standard deep learning methods gradually lose the ability to learn when trained continually on new data. They keep it with *continual backpropagation*, which keeps resetting a small fraction of little-used units. This problem differs from *catastrophic forgetting*, the loss of what was learned earlier.
+
+**Model collapse.** Ilia Shumailov and colleagues (2024) report that models trained indiscriminately on data generated by earlier models develop irreversible defects and lose track of the original data. Matthias Gerstgrasser and colleagues find that collapse is avoided when synthetic data is added to the real data instead of replacing it.
+
+**Sociotechnical harms.** AI ethics studies harm that arises from technology and social life together. Renee Shelby and colleagues (2023) sort harms of algorithmic systems into five types: representational, allocative, quality-of-service, interpersonal and social system harms.
+
+**Multi-agent risks.** Lewis Hammond and colleagues (2025) argue that networks of advanced AI agents bring risks that single systems do not, grouped as miscoordination, conflict and collusion. Alistair Reid and colleagues (2025) name *cascading reliability failures*, where one agent's errors spread and are reinforced across a network.
+
+**System safety.** Roel Dobbe (2022), drawing on Nancy Leveson's work in safety engineering, argues that preventing AI harm requires looking at the whole sociotechnical system: technical parts, people and institutions. Inioluwa Deborah Raji and Dobbe make a related case that AI safety should learn from how deployed systems actually fail.
+
+### References
+
+#### Works discussed
+
+- Basiri, A. et al. (2016). [Chaos engineering](https://arxiv.org/pdf/1702.05843) (preprint). *IEEE Software* 33(3).
+- Bateson, G. (1972). *Steps to an Ecology of Mind*.
+- Bland, L. M. et al. [Developing a standardized definition of ecosystem collapse for risk assessment](https://research.monash.edu/en/publications/developing-a-standardized-definition-of-ecosystem-collapse-for-ri) (record).
+- Bonanno, G. A. and Diminich, E. D. [Annual research review: Positive adjustment to adversity](https://pmc.ncbi.nlm.nih.gov/articles/PMC3606676).
+- Brave Heart, M. Y. H. and DeBruyn, L. M. (1998). [The American Indian holocaust: Healing historical unresolved grief](https://coloradosph.cuanschutz.edu/docs/librariesprovider205/journal_files/vol8/8_2_1998_60_yellowhorsebraveheart.pdf).
+- Buldyrev, S. V. et al. (2010). [Catastrophic cascade of failures in interdependent networks](https://link.springer.com/article/10.1038/nature08932). *Nature* 464.
+- Connell, J. H. (1978). Diversity in tropical rain forests and coral reefs. *Science* 199.
+- Dobbe, R. I. J. (2022). [System safety and artificial intelligence](https://arxiv.org/pdf/2202.09292). *Oxford Handbook of AI Governance*.
+- Dohare, S. et al. (2024). [Loss of plasticity in deep continual learning](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11338828/). *Nature* 632.
+- Erikson, K. (1976). [*Everything in Its Path*](https://www.simonandschuster.com/books/Everything-in-its-Path/Kai-T-Erikson/9780671240677) (publisher's page).
+- Gerstgrasser, M. et al. (2024). [Is model collapse inevitable?](https://arxiv.org/abs/2404.01413) arXiv:2404.01413.
+- Gunderson, L. H. and Holling, C. S., eds. (2002). *Panarchy*.
+- Hammond, L. et al. (2025). [Multi-agent risks from advanced AI](https://arxiv.org/abs/2502.14143). arXiv:2502.14143.
+- Herman, J. L. (1992). *Trauma and Recovery*.
+- Holling, C. S. (1973). [Resilience and stability of ecological systems](https://pure.iiasa.ac.at/id/eprint/26/7/RP-73-003.pdf).
+- Janoff-Bulman, R. (1992). *Shattered Assumptions*.
+- Keith, D. A. et al. (2013). [Scientific foundations for an IUCN Red List of Ecosystems](https://pmc.ncbi.nlm.nih.gov/articles/PMC3648534). *PLoS ONE* 8(5).
+- Maturana, H. and Varela, F. (1980). *Autopoiesis and Cognition*.
+- Perls, F., Hefferline, R. and Goodman, P. (1951). *Gestalt Therapy*.
+- Perrow, C. (1984). *Normal Accidents*.
+- Pezzulo, G. et al. (2021). [Bistability of somatic pattern memories](https://pmc.ncbi.nlm.nih.gov/articles/PMC7935058).
+- Pickett, S. T. A. and White, P. S. (1985). *The Ecology of Natural Disturbance and Patch Dynamics*.
+- Raji, I. D. and Dobbe, R. [Concrete problems in AI safety, revisited](https://arxiv.org/html/2401.10899v1). arXiv:2401.10899.
+- Reid, A. et al. (2025). [Risk analysis techniques for governed LLM-based multi-agent systems](https://arxiv.org/abs/2508.05687v1). arXiv:2508.05687.
+- Rovelli, C. [Relative information at the foundation of physics](https://arxiv.org/abs/1311.0054). arXiv:1311.0054.
+- Scheffer, M. et al. (2001). [Catastrophic shifts in ecosystems](https://doi.org/10.1038/35098000). *Nature* 413.
+- Schumpeter, J. (1942). *Capitalism, Socialism and Democracy*.
+- Shelby, R. et al. (2023). [Sociotechnical harms of algorithmic systems](https://arxiv.org/abs/2210.05791). AIES '23.
+- Shumailov, I. et al. (2024). [AI models collapse when trained on recursively generated data](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11269175/). *Nature* 631.
+- Taleb, N. N. (2012). *Antifragile*.
+- Tedeschi, R. G. and Calhoun, L. G. (2004). [Posttraumatic growth: Conceptual foundations and empirical evidence](https://sites.charlotte.edu/ptgi/wp-content/uploads/sites/9/2013/01/PTG-Conceptual-Foundtns.pdf). *Psychological Inquiry* 15(1).
+- Whitehead, A. N. (1929). *Process and Reality*.
+- Zurek, W. H. (2022). [Quantum theory of the classical](https://pmc.ncbi.nlm.nih.gov/articles/PMC9689795). *Entropy* 24.
+
+#### Reference works and secondary sources
+
+Other:
+
+- On Prigogine: [Nobel Prize press release, 1977](https://nobelprize.org/prizes/chemistry/1977/press-release).
+- On Maturana and Varela: [a secondary account](https://uwe-repository.worktribe.com/index.php/OutputFile/990709).
+- On Pickett and White: [their definition as quoted by the US Forest Service](https://research.fs.usda.gov/download/treesearch/60517.pdf).
+- On Connell: [a review of the intermediate disturbance hypothesis](https://pmc.ncbi.nlm.nih.gov/articles/PMC3078405).
+- On Whitehead: [an overview of *Process and Reality*](https://www.ebsco.com/research-starters/literature-and-writing/process-and-reality-alfred-north-whitehead).
+- On Janoff-Bulman: [a study of the theory](https://digitalcommons.lib.uconn.edu/dissertations/AAI3447452/) (record).
+- On McEwen: [a secondary account of allostatic load](https://scholarsrepository.llu.edu/cgi/viewcontent.cgi?article=2672&context=etd).
+- On the adaptive cycle: [Panarchy: ripples of a boundary concept](https://arxiv.org/pdf/2012.14312).
+- On Hawaiian lava: USGS Volcano Watch on [primary succession](https://www.usgs.gov/news/volcano-watch-lava-flow-forest-primary-succession), [ʻōhiʻa lehua](https://www.usgs.gov/observatories/hvo/news/volcano-watch-lava-loving-ohia-lehua-pioneer-plant-peril) and [kīpuka](https://www.usgs.gov/news/volcano-watch-forested-kipuka-mauna-loa-are-important-oases-life).
+- On Gestalt therapy: [SAGE encyclopedia entry](https://sk.sagepub.com/ency/edvol/embed/the-sage-encyclopedia-of-theory-in-counseling-and-psychotherapy/chpt/gestalt-therapy).
+
+
+
+
 
 ## Premise 10: reflexive systems
 
@@ -492,52 +660,3 @@ PRO’s strength lies less in any single premise than in what the premises do to
 
 The intended effect is that an AI which understands PRO takes part in fewer malicious actions. Neighbouring work includes Floridi’s information ethics (2013), [Birhane’s relational ethics](https://doi.org/10.1016/j.patter.2021.100205) (2021), training from written principles ([Bai and colleagues](https://arxiv.org/pdf/2212.08073) 2022) and evidence that narrow fine-tuning can spread into broad misconduct ([Betley and colleagues](https://arxiv.org/pdf/2502.17424) 2025). None of these shows that adopting an ontology reduces malicious action. That is the empirical question, and it calls for comparison with no framework and with a systems-theory primer of similar length.
 
-## Review and Additional References
-
-Note: † marks a detail still to confirm. 
-
-- Badiou, A. (1997/2000). *Deleuze: The Clamor of Being*, trans. L. Burchill. University of Minnesota Press.
-- Bai, Y. et al. (2022). Constitutional AI: harmlessness from AI feedback. arXiv:2212.08073.
-- Barad, K. (2007). *Meeting the Universe Halfway*. Duke University Press.
-- Bateson, G. (1972). *Steps to an Ecology of Mind*. San Francisco: Chandler. † publisher
-- Bengtsson, J. et al. (2003). Reserves, resilience and dynamic landscapes. *Ambio* 32(6): 389–396.
-- Betley, J. et al. (2025). Emergent misalignment: narrow finetuning can produce broadly misaligned LLMs. arXiv:2502.17424.
-- Birhane, A. (2021). Algorithmic injustice: a relational ethics approach. *Patterns* 2(2): 100205.
-- Chakravartty, A. (2003). The structuralist conception of objects. *Philosophy of Science* 70(5): 867–878.
-- Deleuze, G. (1968/1994). *Difference and Repetition*, trans. P. Patton. New York: Columbia University Press.
-- Esfeld, M. and Lam, V. (2008). Moderate structural realism about space-time. *Synthese* 160: 27–46.
-- Esfeld, M. and Lam, V. (2011). Ontic structural realism as a metaphysics of objects. In A. Bokulich and P. Bokulich, eds., *Scientific Structuralism*. Springer.
-- Faye, J. and Jaksland, R. (2021). Barad, Bohr, and quantum mechanics. *Synthese* 199. † pages
-- Floridi, L. (2004). Informational realism. CAP2003 conference paper.
-- Floridi, L. (2008). A defence of informational structural realism. *Synthese* 161: 219–253.
-- Floridi, L. (2011). *The Philosophy of Information*. † venue 
-- Floridi, L. (2013). *The Ethics of Information*. Oxford University Press.
-- Floridi, L. (n.d.). Data. PhilArchive FLOD-2. † venue and year
-- Foerster, H. von (2003). *Understanding Understanding: Essays on Cybernetics and Cognition*. New York: Springer.
-- French, S. (2014). *The Structure of the World: Metaphysics and Representation*. Oxford University Press.
-- Garfield, J. L., trans. (1995). *The Fundamental Wisdom of the Middle Way*. Oxford University Press.
-- Hallward, P. (2006). *Out of This World: Deleuze and the Philosophy of Creation*. London: Verso. † publisher
-- Harman, G. (2009). *Prince of Networks: Bruno Latour and Metaphysics*. Melbourne: re.press.
-- Holling, C. S. (1973). Resilience and stability of ecological systems. *Annual Review of Ecology and Systematics* 4: 1–23.
-- Kastner, R. E. (2024). Conventional quantum theory does not support a coherent relational account. arXiv:2406.17290.
-- Koslicki, K. (2018). *Form, Matter, Substance*. Oxford University Press.
-- Ladyman, J. and Ross, D. (2007). *Every Thing Must Go*. Oxford University Press.
-- Lakatos, I. (1978). *The Methodology of Scientific Research Programmes: Philosophical Papers, Volume 1*, ed. J. Worrall and G. Currie. Cambridge University Press.
-- Lowe, E. J. (2006). *The Four-Category Ontology*. Oxford: Clarendon Press. † publisher and year
-- Luhmann, N. (1984/1995). *Social Systems*, trans. J. Bednarz with D. Baecker. Stanford University Press.
-- Maturana, H. and Varela, F. (1980). *Autopoiesis and Cognition*. Dordrecht: Reidel.
-- Metzinger, T. (2003). *Being No One: The Self-Model Theory of Subjectivity*. Cambridge, MA: MIT Press.
-- Nicholson, D. J. and Dupré, J., eds. (2018). *Everything Flows: Towards a Processual Philosophy of Biology*. Oxford University Press.
-- Prigogine, I. and Stengers, I. (1984). *Order out of Chaos*. New York: Bantam.
-- Rescher, N. (1996). *Process Metaphysics: An Introduction to Process Philosophy*. Albany: SUNY Press.
-- Rovelli, C. (1996). Relational quantum mechanics. *International Journal of Theoretical Physics* 35: 1637–1678.
-- Saussure, F. de (1916/1983). *Course in General Linguistics*, trans. R. Harris. London: Duckworth.
-- Scheffer, M. et al. (2001). Catastrophic shifts in ecosystems. *Nature* 413: 591–596. † end page
-- Seibt, J. (2012, rev. 2022). Process philosophy. *Stanford Encyclopedia of Philosophy*.
-- Simondon, G. (2020). *Individuation in Light of Notions of Form and Information*, trans. T. Adkins. University of Minnesota Press.
-- Stacey, B. C. (2022). The de-relationalizing of relational quantum mechanics. arXiv:2211.03230.
-- Steward, H. (2020). Substances, agents and processes. *Philosophy* 95(1): 41–61.
-- Todd, Z. (2016). An Indigenous feminist’s take on the ontological turn: “ontology” is just another word for colonialism. *Journal of Historical Sociology* 29(1): 4–22.
-- Watts, V. (2013). Indigenous place-thought and agency amongst humans and non-humans. *Decolonization* 2(1): 20–34.
-- Westerhoff, J. (2009). *Nāgārjuna’s Madhyamaka*. Oxford University Press.
-- Whitehead, A. N. (1929/1978). *Process and Reality*, corrected ed., D. R. Griffin and D. W. Sherburne. New York: Free Press. † edition details
